@@ -2,7 +2,7 @@
 
 ## 1. 项目定位与目标期刊
 - **项目全称**：CT-Shield — Physically Certified State Estimation and Safety Control Shielding for Embodied Tactile Manipulation
-- **代码与证据仓库**：`https://github.com/phr-devil/63`（已冻结 v1.0，所有数值溯源至 `runs/FREEZE_MANIFEST.json`）
+- **代码与证据仓库**：`https://github.com/phr-devil/69`（已冻结 v1.0，所有数值溯源至 `runs/FREEZE_MANIFEST.json`）
 - **目标期刊**：主攻 ***Nature Communications***（主打高维耦合触觉系统的安全不可辨识极限、主动微探针破局原理与零容差形式化认证）；备选保底 ***IEEE Transactions on Robotics (T-RO)*** / ***Automatica***。**不强行对标 *Science Robotics***（本项目无实体机械臂闭环硬件部署）。
 
 ## 2. 核心科学故事与三大贡献
