@@ -38,3 +38,22 @@
    - 必须如实讨论四大负结果/边界：(a) `arbitrary_obj` 32.35 N 超量程致覆盖率降至 91.27%；(b) 切向标定残差（$\pm 1.07\text{ N}$）致真实数据高保守干预率（89.7%–95.4%）；(c) OOD 冲击下零增量抱闸无法阻止外部切向滑落；(d) $N=16$ 耗时 ~90 ms 触发 50 ms 超时备份。
 4. **数据绝对溯源**：
    - 论文中出现的每一个百分比、耗时与区间数字，必须严格取自根目录 `CLAIM_EVIDENCE_MATRIX.md`、`docs/handoff/EXPERIMENTS_AND_FIGS.md` 与各阶段 `receipt.json`，严禁 AI 自行四舍五入捏造或外推数据。
+
+
+---
+
+## 5. 冻结状态、关键工程决策与接续条件（G13 v2 Handoff Role）
+- **当前状态**：`DEVELOPMENT_FREEZE`（Run 01–08 全部完成，9 项永久回归全过，4 个核心纯有理数模块 `ISOLATION_OK`，完整哈希冻结于 [runs/FREEZE_MANIFEST.json](../../runs/FREEZE_MANIFEST.json)）。
+- **已完成事项**：
+  - 理论线（CT-T）定理 1–6、定理 5'、命题 1–2 全量形式化陈述与反例对齐（见 [THEORY_COMPLETE.md](THEORY_COMPLETE.md)）；
+  - 算法与验证线（CT-A）2 单元与 $4N$ 维耦合阵列、3D 勾股有理摩擦锥、`warmstart_hierarchical` 加速、独立非线性 Hertz 审计（Run 06）与真实硬件 UniTac-NV 离线审计（Run 07b）；
+  - 5 张顶刊高清论文图表（`figures/fig1`–`fig5` 矢量 PDF + 300 DPI PNG）与双语 Caption（见 [EXPERIMENTS_AND_FIGS.md](EXPERIMENTS_AND_FIGS.md)）。
+- **未完成 / 明确排除事项**：
+  - 无实体机械臂闭环硬件部署；
+  - 论文正文 LaTeX 撰写、审稿人 Rebuttal 及投稿系统提交（Manuscript ID 当前为 `NOT_ASSIGNED`）；
+  - $N=16$ 尚未压入 $50\text{ ms}$ 红线（当前 `90.2 ms`，由超时门禁确定性切入备份）。
+- **关键决策与工程教训索引**：完整逐阶段决策与失败教训记录于 [runs/lessons.md](../../runs/lessons.md)（涵盖 Neumaier-Shcherbina 对偶修复、Chebyshev 中心内缩反例见证、$W=3$ 拐点与 $W\ge 2$ 热启动门禁、Primal Simplex 热启动与分层基证书加速、OOD 零增量抱闸局限及 UniTac-NV 非正交安装角标定残差剖析）。
+- **后续论文 / Rebuttal 接续条件**：
+  1. 论文撰写可直接基于本目录 5 份文档与 `CLAIM_EVIDENCE_MATRIX.md` 开展，无需重新运行实验；
+  2. 若审稿人要求在 UniTac-NV 上进一步提升 `SAFE` 放行率，需在**不破坏零泄漏划分**的前提下对校准集引入非线性标定或刚体手眼角解耦（属于 v1.1 增量工作，不可静默覆盖已冻结的 Run 07b）；
+  3. 若需将 $N=16$ 压入 $50\text{ ms}$ 或增强 OOD 抗滑移韧性，建议分别探索多线程并行求解 $1+N$ 个法向 LP 与“有界防滑增压卸载”备份律。

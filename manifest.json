@@ -1,0 +1,488 @@
+{
+  "schema_version": "g13-handoff/2",
+  "project_id": "CT-Shield-69",
+  "manuscript_id": "NOT_ASSIGNED",
+  "delivery_mode": "GITHUB_HANDOFF",
+  "repository": "https://github.com/phr-devil/69",
+  "branch": "main",
+  "source_commit": "65d82046319b98cace59c435e88e3ea302ed3309",
+  "delivery_id": "ct-shield-69-g13v2-20261206",
+  "generated_at_utc": "2026-12-06T07:50:26.639968+00:00",
+  "scope": {
+    "goal": "Self-contained GitHub research handoff for CT-Shield v1.0 (DEVELOPMENT_FREEZE) enabling context-free collaborators and AI agents to understand the theory, inspect exact rational code/receipts, and plan paper writing or continuation.",
+    "included_claims": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8"
+    ],
+    "included_runs": [
+      "run01",
+      "run02",
+      "run03",
+      "run04",
+      "run05",
+      "run06",
+      "run07",
+      "run07b",
+      "run08"
+    ],
+    "included_modules": [
+      "src/models",
+      "src/observers",
+      "src/cbf",
+      "src/verifier",
+      "src/sim",
+      "tests"
+    ],
+    "explicit_exclusions": [
+      "No closed-loop physical robotic arm deployment or hardware-in-the-loop (HIL) experiments.",
+      "Offline hardware replay (Run 07, Run 07b) does not constitute closed-loop physical safety.",
+      "Exact Fraction verification inside the model envelope does not eliminate out-of-distribution (OOD) model mismatch."
+    ]
+  },
+  "documents": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "theory": "docs/handoff/THEORY_COMPLETE.md",
+    "algorithm": "docs/handoff/ALGORITHM.md",
+    "results": [
+      "docs/handoff/EXPERIMENTS_AND_FIGS.md",
+      "CLAIM_EVIDENCE_MATRIX.md"
+    ],
+    "reproduction": "docs/handoff/REPRODUCE.md",
+    "handoff": "docs/handoff/PAPER_WRITING_BRIEF.md"
+  },
+  "required_artifacts": [
+    {
+      "path": "README.md",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "3330213fba4b759c554465af896d70ac7b45ba7e79520ce298d497c1df9416b0"
+    },
+    {
+      "path": "AGENTS.md",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "14fe64c08da53f2950e70d3fc700a2e25c632e3472965a6a70507a078bf0d81a"
+    },
+    {
+      "path": "CLAIM_EVIDENCE_MATRIX.md",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "4dd67722d9afc3fe42640286e8019d0ff0d08ca6c6b600dbeef091c083ec9148"
+    },
+    {
+      "path": "docs/handoff/THEORY_COMPLETE.md",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "faf1b1ad75f8d003618b38040cd0a807711e3a2b218f693870de7952722e6bdd"
+    },
+    {
+      "path": "docs/handoff/ALGORITHM.md",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "372d50ae5971fd0457c616ae649c1570ca4e4c1c101048405e79e721f0c7c682"
+    },
+    {
+      "path": "docs/handoff/EXPERIMENTS_AND_FIGS.md",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "afe6c6d9f66b0cdc8aaf4e3f2d22695f73d913e74470c9ec120786ee9a8d5e4d"
+    },
+    {
+      "path": "docs/handoff/REPRODUCE.md",
+      "requirement": "required",
+      "purpose": "reproduction",
+      "sha256": "020b7c9e3178d0e44c37f94d8faa7ecd69e2dabd1d31dd48b338180e95d4b14e"
+    },
+    {
+      "path": "docs/handoff/PAPER_WRITING_BRIEF.md",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "a58c71f1d54cc80f5b158b563495a70d1a98b4279688d1df5dc4d0a5037bd200"
+    },
+    {
+      "path": "runs/lessons.md",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "15f109bfd2bfdbc38d4f68f8fd3df15a1fdd640d8d15f97af0f694c025a91db3"
+    },
+    {
+      "path": "runs/FREEZE_MANIFEST.json",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "1085f98a34958e3810a6151b9d10e49d4ce6ece077d3ac28b80f74208b9e7515"
+    },
+    {
+      "path": "requirements.txt",
+      "requirement": "required",
+      "purpose": "reproduction",
+      "sha256": "bc78b69c92fb0828ea8c67418f35a327394fae60d76a8e41f80b33b08b62ac2d"
+    },
+    {
+      "path": "data/raw_hardware/README.md",
+      "requirement": "optional",
+      "purpose": "reproduction",
+      "sha256": "d34960841de0df73452bd9154179dab78aae6d85a9a733cfe2fcbfb386a15546"
+    },
+    {
+      "path": "src/models/minimal_contact.py",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "d8d84608ec0cd595f3b96589d13617e0fc17fe8a992c3163d364b79d9affe1c1"
+    },
+    {
+      "path": "src/models/coupled_array.py",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "8d9b8836fbc9cb5f6cdad498fddfc878ada7399a6f0a6342631862fa7335c829"
+    },
+    {
+      "path": "src/observers/sliding_window.py",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "7c51364419af7b628b8514644f1ede88c394e15ad03e63adb815cd48759239b4"
+    },
+    {
+      "path": "src/observers/stiffness_id.py",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "fc4a5b01eb9515d65973ed1995fe2ba095b6dbf1d78eb088487404b755a8e98b"
+    },
+    {
+      "path": "src/cbf/friction_cone.py",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "15dd635b701887b99323c310b8e8bf376bf8677b1967bc4e2787cf5e62f41ba8"
+    },
+    {
+      "path": "src/cbf/shield_proto.py",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "99cc203ea767bd445a8256acf2820135909f57daf72040c5e69d2f0fbac5a13b"
+    },
+    {
+      "path": "src/cbf/array_shield.py",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "5a5b4e2ab0d3d90b814e4e50265defe5ef5eeb7a1537950a95d21f0865ebcd58"
+    },
+    {
+      "path": "src/cbf/ekf_cbf_baseline.py",
+      "requirement": "optional",
+      "purpose": "reproduction",
+      "sha256": "d3a4e0edaa61ff9bb8816e87e8126b9234c46c5b21b88c64c4449c13beaf9917"
+    },
+    {
+      "path": "src/verifier/exact_cert.py",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "ed4af3448f8a0c3b5a9bd2eedf7f943519b1e75e27debb139cbe35948fa55ca7"
+    },
+    {
+      "path": "src/sim/nonlinear_hertz_env.py",
+      "requirement": "optional",
+      "purpose": "reproduction",
+      "sha256": "f3a77b35024a5e4659f69fbed7df435749e7f8865b595d031deceb927a40c0f4"
+    },
+    {
+      "path": "src/sim/uskin_benchmark_data.py",
+      "requirement": "optional",
+      "purpose": "reproduction",
+      "sha256": "722bcc5298a468388a123219d1815dee516b2c45bfb1f5aab7d1ffc28b7c1af9"
+    },
+    {
+      "path": "src/sim/unitac_loader.py",
+      "requirement": "optional",
+      "purpose": "reproduction",
+      "sha256": "a182bc312db880e1b457fc462371b165209592c6710ad4f6b8b663a63ca9e85c"
+    },
+    {
+      "path": "tests/test_theorem1_regression.py",
+      "requirement": "required",
+      "purpose": "reproduction",
+      "sha256": "f1f9bb052d162be8f7465e79686ea166ebb2df4c55ec49270a23e4f0554f9296"
+    },
+    {
+      "path": "tests/test_theorem4_microprobe.py",
+      "requirement": "required",
+      "purpose": "reproduction",
+      "sha256": "597d7c8369bdd391164e6c7436c07d925e0c71c139012e924af560e2ad190d25"
+    },
+    {
+      "path": "tests/test_theorem5_runtime.py",
+      "requirement": "required",
+      "purpose": "reproduction",
+      "sha256": "713e0b1c3a661036e00fdac2c9c3f29eb7fa9362fb4ba0f1fdb2745ae9c6a4be"
+    },
+    {
+      "path": "runs/run01_minimal_probe/receipt.json",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "e3f2c72e4cc6ef17e28aadb07cc3a6a8ebefbd1cd0b8a68b4baabbf7f09f5890"
+    },
+    {
+      "path": "runs/run02_stiffness_and_window/receipt.json",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "56f7a90a801159cacde7251adbb687392fec38090eb9bd7e14d6c40034bd2d13"
+    },
+    {
+      "path": "runs/run03_active_microprobe/receipt.json",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "156016ca572980c4bf8de57886a93c1b1e1b3f35211ef73290d1b7496184dc9b"
+    },
+    {
+      "path": "runs/run04_runtime_state_machine/receipt.json",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "492420f6e03f40c83769f5ad2e334d6722f2db2a0055af4965fd64f8bd0f7f8a"
+    },
+    {
+      "path": "runs/run05_highdim_coupled_3d/receipt.json",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "af931d71bf4fdd58efe2e89484cf4d3c2357396db02da5d114c1c35eb67123e9"
+    },
+    {
+      "path": "runs/run06_realtime_and_nonlinear_audit/receipt.json",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "055f87b210aceeed7853dd0e5c3e678231d0287309073620935064ed75d87eda"
+    },
+    {
+      "path": "runs/run07_public_dataset_audit/receipt.json",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "1933207470fabcd495fb48532c68e678b21f19694e4886890dd78f9f855c833e"
+    },
+    {
+      "path": "runs/run07b_real_hardware_unitac/receipt.json",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "b499d008aa702aa074d0aaccf9f8e751c696ab80845e85c24e358fb1bc0699a1"
+    },
+    {
+      "path": "runs/run08_freeze_and_figures/run_freeze_and_plot.py",
+      "requirement": "optional",
+      "purpose": "reproduction",
+      "sha256": "a47c96b5492b29d68c39bd3fd24cb9eb707f7db3e4128bb16b3436404ab43856"
+    },
+    {
+      "path": "figures/fig1_window_ablation.pdf",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "f10ad9ad069679f269680a452f1028b01ae6aa08a79e813238a8fdb70af4ffc1"
+    },
+    {
+      "path": "figures/fig1_window_ablation.png",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "ed8e281dd7af027f7b3ff87c7078688e39c96e71fda4eee86277367a273b9296"
+    },
+    {
+      "path": "figures/fig2_runtime_state_machine.pdf",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "e19f0ce9f27f872bbb5b7acf6bfbe81d47e76d647f5c0fba6a680b1fc74d775d"
+    },
+    {
+      "path": "figures/fig2_runtime_state_machine.png",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "73bc3625133954c7ac95e9fe7051ac9f36a0ce6c9825212599cf9aa8b8169ac9"
+    },
+    {
+      "path": "figures/fig3_highdim_scaling.pdf",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "24eda66011517b35fbe8a2dee85c60f310822bc8eb5509a70c51213595bc2c5a"
+    },
+    {
+      "path": "figures/fig3_highdim_scaling.png",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "13dfcafe61cdc2b3512f6ff060c585af3e1ada85f0307d1484e3e51acfc91340"
+    },
+    {
+      "path": "figures/fig4_nonlinear_hertz_audit.pdf",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "564ff3b6c4044f5794f2d48c372cf53229b4fa2ea89b66a2e32c807bb3abdf35"
+    },
+    {
+      "path": "figures/fig4_nonlinear_hertz_audit.png",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "e076e318bfc714f592d638e5501bf4db4201e192813f509bb7c27b1eb21861ca"
+    },
+    {
+      "path": "figures/fig5_unitac_real_hardware.pdf",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "bf65af59582d157242670475127f9956d7212d1b679706a878912c9e19f10079"
+    },
+    {
+      "path": "figures/fig5_unitac_real_hardware.png",
+      "requirement": "required",
+      "purpose": "understanding",
+      "sha256": "0db3ffeb49848f1ca82063675f93e8d5c77cdfa8012f260f05770854e20f46a8"
+    }
+  ],
+  "evidence_indexes": {
+    "claim_matrix": "CLAIM_EVIDENCE_MATRIX.md",
+    "experiments_summary": "docs/handoff/EXPERIMENTS_AND_FIGS.md",
+    "freeze_manifest": "runs/FREEZE_MANIFEST.json",
+    "lessons_learned": "runs/lessons.md",
+    "claims": [
+      {
+        "id": "C1",
+        "scope": "Zero-tolerance pure-Fraction dual certificate & nonlinear counterexample witness",
+        "evidence": [
+          "runs/run01_minimal_probe/receipt.json",
+          "src/verifier/exact_cert.py"
+        ],
+        "counter_evidence": "W=1 hysteresis conservatism; float LP vertices need Chebyshev shrinkage",
+        "source_commit": "65d82046319b98cace59c435e88e3ea302ed3309",
+        "audit_status": "VERIFIED_LOCAL"
+      },
+      {
+        "id": "C2",
+        "scope": "Theorem 1 blind-zone No-Go gate Phi(y_t) < 0 & interval stiffness QP",
+        "evidence": [
+          "runs/run02_stiffness_and_window/receipt.json",
+          "tests/test_theorem1_regression.py"
+        ],
+        "counter_evidence": "Heterogeneous saturation thresholds degrade on balanced or reversed asymmetric loads",
+        "source_commit": "65d82046319b98cace59c435e88e3ea302ed3309",
+        "audit_status": "VERIFIED_LOCAL"
+      },
+      {
+        "id": "C3",
+        "scope": "Sliding-window W=3 theoretical minimum & engineering knee",
+        "evidence": [
+          "runs/run02_stiffness_and_window/receipt.json",
+          "figures/fig1_window_ablation.pdf"
+        ],
+        "counter_evidence": "W>=4 yields diminishing returns while Fraction verification latency grows linearly",
+        "source_commit": "65d82046319b98cace59c435e88e3ea302ed3309",
+        "audit_status": "VERIFIED_LOCAL"
+      },
+      {
+        "id": "C4",
+        "scope": "Theorem 4 W=3 active safe microprobe & blind-probe nullspace gate",
+        "evidence": [
+          "runs/run03_active_microprobe/receipt.json",
+          "tests/test_theorem4_microprobe.py"
+        ],
+        "counter_evidence": "Cannot eliminate physical F_max ceiling noise-limit ABSTAIN; W=1 cold-start probe is weak",
+        "source_commit": "65d82046319b98cace59c435e88e3ea302ed3309",
+        "audit_status": "VERIFIED_LOCAL"
+      },
+      {
+        "id": "C5",
+        "scope": "Theorem 5 / 5-prime 3-mode runtime state machine, negative microprobe & 50ms timeout gate",
+        "evidence": [
+          "runs/run04_runtime_state_machine/receipt.json",
+          "tests/test_theorem5_runtime.py",
+          "figures/fig2_runtime_state_machine.pdf"
+        ],
+        "counter_evidence": "Requires W>=2 warmup; timeout fallback does not guarantee physical zero-slip under OOD",
+        "source_commit": "65d82046319b98cace59c435e88e3ea302ed3309",
+        "audit_status": "VERIFIED_LOCAL"
+      },
+      {
+        "id": "C6",
+        "scope": "Theorem 6 4N coupled array bounds (6.1/6.2) & Proposition 1 3D rational friction cone (M=8/16)",
+        "evidence": [
+          "runs/run05_highdim_coupled_3d/receipt.json",
+          "src/cbf/friction_cone.py",
+          "src/models/coupled_array.py"
+        ],
+        "counter_evidence": "Baseline full_lp exceeds 50ms starting at N=4 (1732ms at N=16, M=16)",
+        "source_commit": "65d82046319b98cace59c435e88e3ea302ed3309",
+        "audit_status": "VERIFIED_LOCAL"
+      },
+      {
+        "id": "C7",
+        "scope": "Warm-start hierarchical 10.5x-24.4x speedup & nonlinear Hertz mismatch audit",
+        "evidence": [
+          "runs/run06_realtime_and_nonlinear_audit/receipt.json",
+          "figures/fig3_highdim_scaling.pdf",
+          "figures/fig4_nonlinear_hertz_audit.pdf"
+        ],
+        "counter_evidence": "N=16 averages 90.2ms (>50ms); OOD shock_scale=1.6 causes 36.67% slip under u_fb=0; SetMembership-NominalCBF also gets 0% violation in-envelope",
+        "source_commit": "65d82046319b98cace59c435e88e3ea302ed3309",
+        "audit_status": "VERIFIED_LOCAL"
+      },
+      {
+        "id": "C8",
+        "scope": "Zero-leakage offline coverage & early-warning audit on uSkin spec & real UniTac-NV logs",
+        "evidence": [
+          "runs/run07_public_dataset_audit/receipt.json",
+          "runs/run07b_real_hardware_unitac/receipt.json",
+          "figures/fig5_unitac_real_hardware.pdf"
+        ],
+        "counter_evidence": "Offline replay != closed-loop safety; arbitrary_obj 3D coverage drops to 91.27%; non-orthogonal shear residual (+/-1.07 N) causes 89.7%-95.4% CORRECTED conservatism",
+        "source_commit": "65d82046319b98cace59c435e88e3ea302ed3309",
+        "audit_status": "VERIFIED_LOCAL"
+      }
+    ]
+  },
+  "external_dependencies": [
+    {
+      "id": "EXT_UNITAC_NV",
+      "name": "UniTac-NV Dataset",
+      "url": "https://github.com/JiannnH/UniTac-NV",
+      "access_guide": "data/raw_hardware/README.md",
+      "local_ignored_path": "data/raw_hardware/UniTac-NV Dataset/",
+      "required_for_understanding": false,
+      "required_for_reproduction": "Required ONLY to re-run Run 07b (runs/run07b_real_hardware_unitac/run_all.py); persisted receipts & CSV summaries are already included."
+    }
+  ],
+  "known_gaps": [
+    {
+      "id": "GAP_01_NO_PHYSICAL_ROBOT",
+      "severity": "high",
+      "description": "No closed-loop physical robotic arm deployment; Run 07b is offline replay on raw hardware logs only."
+    },
+    {
+      "id": "GAP_02_N16_LATENCY_EXCEEDS_50MS",
+      "severity": "medium",
+      "description": "At N=16 (64 states, M=16), warmstart_hierarchical averages 90.23 ms (P95 108.13 ms), exceeding the 50 ms real-time gate and triggering deterministic timeout fallback."
+    },
+    {
+      "id": "GAP_03_OOD_ZERO_FALLBACK_SLIP",
+      "severity": "medium",
+      "description": "Under deliberate OOD shock_scale=1.6 (in_model_envelope=False), zero-increment hold fallback u_fb=0 preserves 0% crush but cannot prevent 36.67% slip under sustained external tangential impulse."
+    },
+    {
+      "id": "GAP_04_UNITAC_ARBITRARY_OBJ_COVERAGE",
+      "severity": "medium",
+      "description": "On UniTac-NV arbitrary_obj (peak 32.35 N vs 11.5 N calibration range), zero-leakage joint 3D coverage drops to 91.27% (hexagonal_TPU: 96.67%)."
+    },
+    {
+      "id": "GAP_05_UNITAC_SHEAR_CONSERVATISM",
+      "severity": "medium",
+      "description": "Non-orthogonal sensor-to-FT mounting angle amplifies tangential calibration residuals (+/-1.07 N PAC q99), lowering raw SAFE pass-through to 2.2%-4.6% (89.7%-95.4% CORRECTED)."
+    },
+    {
+      "id": "GAP_06_COLD_READ_PENDING",
+      "severity": "low",
+      "description": "Independent cold-read verification in a fresh context-free session has not yet been executed (COLD_READ_NOT_RUN)."
+    }
+  ],
+  "validation": {
+    "local": "PASS",
+    "remote": "NOT_RUN",
+    "cold_read": "NOT_RUN",
+    "understanding_delivery": "READY_LOCAL",
+    "reproduction_dependencies": "SELF_CONTAINED_EXCEPT_RUN07B_RAW_DATA"
+  }
+}

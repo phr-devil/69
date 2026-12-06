@@ -30,6 +30,12 @@ where $K \in \mathbb{Q}^{N \times N}$ is an invertible non-diagonal elastomer co
    - 2D: $|p_{\tau,i}| \le \mu_{\min} p_{n,i}$;
    - 3D: $\|p_{\tau,i}\|_2 = \sqrt{f_{tx,i}^2 + f_{ty,i}^2} \le \mu_{\min} p_{n,i}$.
 
+### 1.4 Standing Assumptions (A1–A3) & Proof-Artifact Note
+- **A1 (Bounded Observation Noise & Process Disturbance)**: Sensor noise $|\nu_{t}| \le \delta$ and process disturbance $|d_t| \le \bar{d}$ lie strictly inside known rational $\ell_\infty$ boxes.
+- **A2 (Bounded Multiplicative Contact Stiffness & Sustained Contact)**: Unknown per-taxel normal stiffness satisfies $0 < K_{\text{env,min},i} \le k_{n,i} \le K_{\text{env,max},i}$ with ratio $\rho_K \ge 1$; Theorem 4 identification additionally requires strictly unsaturated readings and sustained contact across 3 consecutive steps.
+- **A3 (Invertible Coupling & First-Order Linear Viscoelastic Hysteresis)**: In the $4N$ coupled array, normal coupling matrix $K \in \mathbb{Q}^{N \times N}$ is invertible ($\|K^{-1}\|_\infty < \infty$) and hysteresis follows first-order linear recursion $z_{t+1} = \alpha_z z_t + \beta_z p_{n,t}$.
+- **Missing-Artifact Disclosure**: Full line-by-line LaTeX proof appendices originate from the theory track (CT-T) manuscript draft and are not duplicated verbatim here; this document records exact statements, formulas, rational counterexamples, executable regression links, and applicable boundaries.
+
 ---
 
 ## 2. Core Theorems & Propositions
