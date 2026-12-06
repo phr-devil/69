@@ -1,0 +1,9 @@
+{
+  "run_id": "run04_runtime_state_machine",
+  "timestamp_utc": "2026-12-04T12:39:24.930865+00:00",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "stdlib_isolated_verifier_and_stiffness_id": true,
+  "theorem5_eta_test_C": "1",
+  "theorem5_eta_test_D": "1/2",
+  "min_warmup_window": 2
+}

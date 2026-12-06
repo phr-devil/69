@@ -1,0 +1,390 @@
+{
+  "run_id": "run05_highdim_coupled_3d",
+  "timestamp_utc": "2026-12-04T14:40:56.576507+00:00",
+  "status": "COMPLETED",
+  "stdlib_isolated_core_modules": true,
+  "legacy_9_regressions": {
+    "total_tests_run": 9,
+    "failures": 0,
+    "errors": 0,
+    "all_passed": true
+  },
+  "bench_A_theorem6_coupling": {
+    "total_cases": 12,
+    "width_bound_6_2_pass_rate": 1.0,
+    "farkas_dual_6_1_consistency_rate": 1.0,
+    "all_passed": true
+  },
+  "bench_B_3d_friction_cone": {
+    "M8": {
+      "M": 8,
+      "c_M_exact": "9237/10000",
+      "c_M_float": 0.9237,
+      "soundness_proof_passed": true,
+      "tested_points": 720,
+      "false_safe_count": 0,
+      "empirical_conservatism_loss_pct": 7.63,
+      "theoretical_loss_pct": 7.612,
+      "loss_gap_pct": 0.018,
+      "max_normal_denominator": 985
+    },
+    "M16": {
+      "M": 16,
+      "c_M_exact": "9807/10000",
+      "c_M_float": 0.9807,
+      "soundness_proof_passed": true,
+      "tested_points": 720,
+      "false_safe_count": 0,
+      "empirical_conservatism_loss_pct": 1.93,
+      "theoretical_loss_pct": 1.9215,
+      "loss_gap_pct": 0.0085,
+      "max_normal_denominator": 39937
+    }
+  },
+  "bench_C_scaling_N2_to_N16": {
+    "full_lp": {
+      "M8": {
+        "N2": {
+          "N": 2,
+          "state_dim_4N": 8,
+          "n_xi": 24,
+          "n_poly_rows": 116,
+          "n_lp_solved": 19,
+          "mean_lp_ms": 29.533,
+          "mean_qp_ms": 0.55,
+          "mean_verify_ms": 2.547,
+          "mean_total_ms": 32.932,
+          "p95_total_ms": 37.555,
+          "timeout_rate_50ms": 0.0,
+          "counts": {
+            "SAFE": 5,
+            "CORRECTED": 1,
+            "ABSTAIN": 0
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        },
+        "N4": {
+          "N": 4,
+          "state_dim_4N": 16,
+          "n_xi": 48,
+          "n_poly_rows": 232,
+          "n_lp_solved": 37,
+          "mean_lp_ms": 79.683,
+          "mean_qp_ms": 0.73,
+          "mean_verify_ms": 14.302,
+          "mean_total_ms": 95.262,
+          "p95_total_ms": 109.592,
+          "timeout_rate_50ms": 1.0,
+          "counts": {
+            "SAFE": 0,
+            "CORRECTED": 0,
+            "ABSTAIN": 6
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        },
+        "N8": {
+          "N": 8,
+          "state_dim_4N": 32,
+          "n_xi": 96,
+          "n_poly_rows": 464,
+          "n_lp_solved": 73,
+          "mean_lp_ms": 230.4,
+          "mean_qp_ms": 0.597,
+          "mean_verify_ms": 58.203,
+          "mean_total_ms": 290.4,
+          "p95_total_ms": 340.383,
+          "timeout_rate_50ms": 1.0,
+          "counts": {
+            "SAFE": 0,
+            "CORRECTED": 0,
+            "ABSTAIN": 6
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        },
+        "N16": {
+          "N": 16,
+          "state_dim_4N": 64,
+          "n_xi": 192,
+          "n_poly_rows": 928,
+          "n_lp_solved": 145,
+          "mean_lp_ms": 737.304,
+          "mean_qp_ms": 0.903,
+          "mean_verify_ms": 209.754,
+          "mean_total_ms": 950.273,
+          "p95_total_ms": 1095.701,
+          "timeout_rate_50ms": 1.0,
+          "counts": {
+            "SAFE": 0,
+            "CORRECTED": 0,
+            "ABSTAIN": 6
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        }
+      },
+      "M16": {
+        "N2": {
+          "N": 2,
+          "state_dim_4N": 8,
+          "n_xi": 24,
+          "n_poly_rows": 116,
+          "n_lp_solved": 35,
+          "mean_lp_ms": 61.049,
+          "mean_qp_ms": 0.609,
+          "mean_verify_ms": 5.329,
+          "mean_total_ms": 67.468,
+          "p95_total_ms": 79.51,
+          "timeout_rate_50ms": 1.0,
+          "counts": {
+            "SAFE": 0,
+            "CORRECTED": 0,
+            "ABSTAIN": 6
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        },
+        "N4": {
+          "N": 4,
+          "state_dim_4N": 16,
+          "n_xi": 48,
+          "n_poly_rows": 232,
+          "n_lp_solved": 69,
+          "mean_lp_ms": 150.538,
+          "mean_qp_ms": 0.614,
+          "mean_verify_ms": 26.002,
+          "mean_total_ms": 177.695,
+          "p95_total_ms": 200.39,
+          "timeout_rate_50ms": 1.0,
+          "counts": {
+            "SAFE": 0,
+            "CORRECTED": 0,
+            "ABSTAIN": 6
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        },
+        "N8": {
+          "N": 8,
+          "state_dim_4N": 32,
+          "n_xi": 96,
+          "n_poly_rows": 464,
+          "n_lp_solved": 137,
+          "mean_lp_ms": 440.979,
+          "mean_qp_ms": 0.748,
+          "mean_verify_ms": 109.458,
+          "mean_total_ms": 552.217,
+          "p95_total_ms": 628.035,
+          "timeout_rate_50ms": 1.0,
+          "counts": {
+            "SAFE": 0,
+            "CORRECTED": 0,
+            "ABSTAIN": 6
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        },
+        "N16": {
+          "N": 16,
+          "state_dim_4N": 64,
+          "n_xi": 192,
+          "n_poly_rows": 928,
+          "n_lp_solved": 273,
+          "mean_lp_ms": 1392.888,
+          "mean_qp_ms": 1.058,
+          "mean_verify_ms": 387.615,
+          "mean_total_ms": 1783.875,
+          "p95_total_ms": 2052.398,
+          "timeout_rate_50ms": 1.0,
+          "counts": {
+            "SAFE": 0,
+            "CORRECTED": 0,
+            "ABSTAIN": 6
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        }
+      }
+    },
+    "box_shared_dual": {
+      "M8": {
+        "N2": {
+          "N": 2,
+          "state_dim_4N": 8,
+          "n_xi": 24,
+          "n_poly_rows": 116,
+          "n_lp_solved": 11,
+          "mean_lp_ms": 15.723,
+          "mean_qp_ms": 0.534,
+          "mean_verify_ms": 2.448,
+          "mean_total_ms": 19.02,
+          "p95_total_ms": 23.18,
+          "timeout_rate_50ms": 0.0,
+          "counts": {
+            "SAFE": 5,
+            "CORRECTED": 1,
+            "ABSTAIN": 0
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        },
+        "N4": {
+          "N": 4,
+          "state_dim_4N": 16,
+          "n_xi": 48,
+          "n_poly_rows": 232,
+          "n_lp_solved": 21,
+          "mean_lp_ms": 39.693,
+          "mean_qp_ms": 0.559,
+          "mean_verify_ms": 8.922,
+          "mean_total_ms": 49.694,
+          "p95_total_ms": 59.867,
+          "timeout_rate_50ms": 0.3333,
+          "counts": {
+            "SAFE": 4,
+            "CORRECTED": 0,
+            "ABSTAIN": 2
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        },
+        "N8": {
+          "N": 8,
+          "state_dim_4N": 32,
+          "n_xi": 96,
+          "n_poly_rows": 464,
+          "n_lp_solved": 41,
+          "mean_lp_ms": 107.89,
+          "mean_qp_ms": 0.704,
+          "mean_verify_ms": 56.684,
+          "mean_total_ms": 166.424,
+          "p95_total_ms": 209.429,
+          "timeout_rate_50ms": 1.0,
+          "counts": {
+            "SAFE": 0,
+            "CORRECTED": 0,
+            "ABSTAIN": 6
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        },
+        "N16": {
+          "N": 16,
+          "state_dim_4N": 64,
+          "n_xi": 192,
+          "n_poly_rows": 928,
+          "n_lp_solved": 81,
+          "mean_lp_ms": 338.141,
+          "mean_qp_ms": 0.966,
+          "mean_verify_ms": 232.533,
+          "mean_total_ms": 573.884,
+          "p95_total_ms": 750.828,
+          "timeout_rate_50ms": 1.0,
+          "counts": {
+            "SAFE": 0,
+            "CORRECTED": 0,
+            "ABSTAIN": 6
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        }
+      },
+      "M16": {
+        "N2": {
+          "N": 2,
+          "state_dim_4N": 8,
+          "n_xi": 24,
+          "n_poly_rows": 116,
+          "n_lp_solved": 11,
+          "mean_lp_ms": 16.192,
+          "mean_qp_ms": 0.565,
+          "mean_verify_ms": 5.255,
+          "mean_total_ms": 22.321,
+          "p95_total_ms": 27.094,
+          "timeout_rate_50ms": 0.0,
+          "counts": {
+            "SAFE": 5,
+            "CORRECTED": 1,
+            "ABSTAIN": 0
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        },
+        "N4": {
+          "N": 4,
+          "state_dim_4N": 16,
+          "n_xi": 48,
+          "n_poly_rows": 232,
+          "n_lp_solved": 21,
+          "mean_lp_ms": 38.869,
+          "mean_qp_ms": 0.551,
+          "mean_verify_ms": 17.048,
+          "mean_total_ms": 56.978,
+          "p95_total_ms": 71.421,
+          "timeout_rate_50ms": 1.0,
+          "counts": {
+            "SAFE": 0,
+            "CORRECTED": 0,
+            "ABSTAIN": 6
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        },
+        "N8": {
+          "N": 8,
+          "state_dim_4N": 32,
+          "n_xi": 96,
+          "n_poly_rows": 464,
+          "n_lp_solved": 41,
+          "mean_lp_ms": 119.768,
+          "mean_qp_ms": 0.756,
+          "mean_verify_ms": 106.397,
+          "mean_total_ms": 227.931,
+          "p95_total_ms": 307.428,
+          "timeout_rate_50ms": 1.0,
+          "counts": {
+            "SAFE": 0,
+            "CORRECTED": 0,
+            "ABSTAIN": 6
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        },
+        "N16": {
+          "N": 16,
+          "state_dim_4N": 64,
+          "n_xi": 192,
+          "n_poly_rows": 928,
+          "n_lp_solved": 81,
+          "mean_lp_ms": 388.52,
+          "mean_qp_ms": 1.187,
+          "mean_verify_ms": 440.644,
+          "mean_total_ms": 832.621,
+          "p95_total_ms": 1167.704,
+          "timeout_rate_50ms": 1.0,
+          "counts": {
+            "SAFE": 0,
+            "CORRECTED": 0,
+            "ABSTAIN": 6
+          },
+          "fraction_cert_pass_rate": 1.0,
+          "false_safe_count": 0
+        }
+      }
+    }
+  },
+  "artifacts_sha256": {
+    "frozen_config.json": "084cb80bb6c6dab93d6427bc0a5040d164df2bdd4ffb33696f33c79c20bdba1c",
+    "bench_A_theorem6_coupling.csv": "a9a738fcec10ea86b433713370109a220b11725240e677289d975f8a2063d399",
+    "bench_B_3d_friction_cone.csv": "7072ec61a445ad0a2d1ee6cb9a22c3ce083229d7600172cf7d15052f47ec0e63",
+    "scaling_latency_N2_to_N16.csv": "67c43666c47c23347e6d7d0578b236f182759805c0a47d3961c7991a1c292bc0",
+    "verification_log.jsonl": "d68b4fdd56f1246a3cfec50e2e904be520ec5f03e3b412409c4105ae03a78c4a",
+    "friction_cone.py": "15dd635b701887b99323c310b8e8bf376bf8677b1967bc4e2787cf5e62f41ba8",
+    "coupled_array.py": "8d9b8836fbc9cb5f6cdad498fddfc878ada7399a6f0a6342631862fa7335c829",
+    "array_shield.py": "f428ec3e93ed39895c29b8b0ea7460e07e84c644f2e1b6f356bb0b0040707991",
+    "exact_cert.py": "757be108cb499abc9acb426fb5b673bc02d3bb14cfb8bbf04a3e40b8ed06dbe1",
+    "shield_proto.py": "99cc203ea767bd445a8256acf2820135909f57daf72040c5e69d2f0fbac5a13b"
+  }
+}

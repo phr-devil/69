@@ -1,0 +1,92 @@
+{
+  "project": "CT-Shield: Physically Certified State Estimation & Safety Control Shielding",
+  "freeze_status": "DEVELOPMENT_FREEZE",
+  "freeze_timestamp_utc": "2026-12-06T03:12:13.836530+00:00",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "final_regression_gate": {
+    "total_tests_run": 9,
+    "failures": 0,
+    "errors": 0,
+    "all_passed": true
+  },
+  "stdlib_isolation_gate": {
+    "passed": true,
+    "detail": "ISOLATION_OK"
+  },
+  "core_source_sha256": {
+    "src/cbf/array_shield.py": "5a5b4e2ab0d3d90b814e4e50265defe5ef5eeb7a1537950a95d21f0865ebcd58",
+    "src/cbf/ekf_cbf_baseline.py": "d3a4e0edaa61ff9bb8816e87e8126b9234c46c5b21b88c64c4449c13beaf9917",
+    "src/cbf/friction_cone.py": "15dd635b701887b99323c310b8e8bf376bf8677b1967bc4e2787cf5e62f41ba8",
+    "src/cbf/shield_proto.py": "99cc203ea767bd445a8256acf2820135909f57daf72040c5e69d2f0fbac5a13b",
+    "src/models/coupled_array.py": "8d9b8836fbc9cb5f6cdad498fddfc878ada7399a6f0a6342631862fa7335c829",
+    "src/models/minimal_contact.py": "d8d84608ec0cd595f3b96589d13617e0fc17fe8a992c3163d364b79d9affe1c1",
+    "src/observers/sliding_window.py": "7c51364419af7b628b8514644f1ede88c394e15ad03e63adb815cd48759239b4",
+    "src/observers/stiffness_id.py": "fc4a5b01eb9515d65973ed1995fe2ba095b6dbf1d78eb088487404b755a8e98b",
+    "src/sim/nonlinear_hertz_env.py": "f3a77b35024a5e4659f69fbed7df435749e7f8865b595d031deceb927a40c0f4",
+    "src/sim/unitac_loader.py": "a182bc312db880e1b457fc462371b165209592c6710ad4f6b8b663a63ca9e85c",
+    "src/sim/uskin_benchmark_data.py": "722bcc5298a468388a123219d1815dee516b2c45bfb1f5aab7d1ffc28b7c1af9",
+    "src/verifier/exact_cert.py": "ed4af3448f8a0c3b5a9bd2eedf7f943519b1e75e27debb139cbe35948fa55ca7"
+  },
+  "run_receipts_sha256": {
+    "run01_minimal_probe": {
+      "path": "runs/run01_minimal_probe/receipt.json",
+      "status": "COMPLETED",
+      "timestamp_utc": "2026-12-04T04:25:23.489352+00:00",
+      "sha256": "e3f2c72e4cc6ef17e28aadb07cc3a6a8ebefbd1cd0b8a68b4baabbf7f09f5890"
+    },
+    "run02_stiffness_and_window": {
+      "path": "runs/run02_stiffness_and_window/receipt.json",
+      "status": "COMPLETED",
+      "timestamp_utc": "2026-12-04T04:43:01.385977+00:00",
+      "sha256": "56f7a90a801159cacde7251adbb687392fec38090eb9bd7e14d6c40034bd2d13"
+    },
+    "run03_active_microprobe": {
+      "path": "runs/run03_active_microprobe/receipt.json",
+      "status": "COMPLETED",
+      "timestamp_utc": "2026-12-04T11:36:28.921140+00:00",
+      "sha256": "156016ca572980c4bf8de57886a93c1b1e1b3f35211ef73290d1b7496184dc9b"
+    },
+    "run04_runtime_state_machine": {
+      "path": "runs/run04_runtime_state_machine/receipt.json",
+      "status": "COMPLETED",
+      "timestamp_utc": "2026-12-04T12:39:24.932368+00:00",
+      "sha256": "492420f6e03f40c83769f5ad2e334d6722f2db2a0055af4965fd64f8bd0f7f8a"
+    },
+    "run05_highdim_coupled_3d": {
+      "path": "runs/run05_highdim_coupled_3d/receipt.json",
+      "status": "COMPLETED",
+      "timestamp_utc": "2026-12-04T14:40:56.576507+00:00",
+      "sha256": "af931d71bf4fdd58efe2e89484cf4d3c2357396db02da5d114c1c35eb67123e9"
+    },
+    "run06_realtime_and_nonlinear_audit": {
+      "path": "runs/run06_realtime_and_nonlinear_audit/receipt.json",
+      "status": "COMPLETED",
+      "timestamp_utc": "2026-12-04T14:58:35.736542+00:00",
+      "sha256": "055f87b210aceeed7853dd0e5c3e678231d0287309073620935064ed75d87eda"
+    },
+    "run07_public_dataset_audit": {
+      "path": "runs/run07_public_dataset_audit/receipt.json",
+      "status": "COMPLETED",
+      "timestamp_utc": "2026-12-04T15:08:02.135853+00:00",
+      "sha256": "1933207470fabcd495fb48532c68e678b21f19694e4886890dd78f9f855c833e"
+    },
+    "run07b_real_hardware_unitac": {
+      "path": "runs/run07b_real_hardware_unitac/receipt.json",
+      "status": "COMPLETED",
+      "timestamp_utc": "2026-12-06T03:07:07.294454+00:00",
+      "sha256": "b499d008aa702aa074d0aaccf9f8e751c696ab80845e85c24e358fb1bc0699a1"
+    }
+  },
+  "publication_figures_sha256": {
+    "figures/fig1_window_ablation.pdf": "f10ad9ad069679f269680a452f1028b01ae6aa08a79e813238a8fdb70af4ffc1",
+    "figures/fig1_window_ablation.png": "ed8e281dd7af027f7b3ff87c7078688e39c96e71fda4eee86277367a273b9296",
+    "figures/fig2_runtime_state_machine.pdf": "e19f0ce9f27f872bbb5b7acf6bfbe81d47e76d647f5c0fba6a680b1fc74d775d",
+    "figures/fig2_runtime_state_machine.png": "73bc3625133954c7ac95e9fe7051ac9f36a0ce6c9825212599cf9aa8b8169ac9",
+    "figures/fig3_highdim_scaling.pdf": "24eda66011517b35fbe8a2dee85c60f310822bc8eb5509a70c51213595bc2c5a",
+    "figures/fig3_highdim_scaling.png": "13dfcafe61cdc2b3512f6ff060c585af3e1ada85f0307d1484e3e51acfc91340",
+    "figures/fig4_nonlinear_hertz_audit.pdf": "564ff3b6c4044f5794f2d48c372cf53229b4fa2ea89b66a2e32c807bb3abdf35",
+    "figures/fig4_nonlinear_hertz_audit.png": "e076e318bfc714f592d638e5501bf4db4201e192813f509bb7c27b1eb21861ca",
+    "figures/fig5_unitac_real_hardware.pdf": "bf65af59582d157242670475127f9956d7212d1b679706a878912c9e19f10079",
+    "figures/fig5_unitac_real_hardware.png": "0db3ffeb49848f1ca82063675f93e8d5c77cdfa8012f260f05770854e20f46a8"
+  }
+}

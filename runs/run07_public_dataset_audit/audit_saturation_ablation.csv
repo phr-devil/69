@@ -1,0 +1,4 @@
+sat_level,y_n_cap_N,total_frames,saturated_frame_rate,safe_rate,corrected_rate,abstain_fallback_rate,certified_safe_rate,fraction_cert_pass_rate,false_safe_count,mean_step_ms,p95_step_ms
+FS_100pct_raw,8.0,320,0.3656,0.1812,0.0125,0.8063,0.1938,1.0,0,41.997,69.028
+FS_70pct_sat,5.6,320,0.4688,0.1875,0.0219,0.7906,0.2094,1.0,0,35.736,62.09
+FS_50pct_sat,4.0,320,0.7844,0.0156,0.0437,0.9406,0.0594,1.0,0,26.581,60.714

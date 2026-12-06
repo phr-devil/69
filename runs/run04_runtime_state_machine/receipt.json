@@ -1,0 +1,139 @@
+{
+  "run_id": "run04_runtime_state_machine",
+  "timestamp_utc": "2026-12-04T12:39:24.932368+00:00",
+  "status": "COMPLETED",
+  "stdlib_isolated_verifier_and_stiffness_id": true,
+  "full_regression_summary": {
+    "total_tests_run": 9,
+    "failures": 0,
+    "errors": 0,
+    "all_passed": true,
+    "suites": [
+      "TestTheorem1Regression (4 tests: Counterexamples A/B, rho_K=2, stdlib)",
+      "TestTheorem4Microprobe (3 tests: Test A nullspace, Test B escape, stdlib)",
+      "TestTheorem5Runtime (2 tests: Test C negative microprobe, Test D 30-step stress)"
+    ]
+  },
+  "test_C_negative_microprobe": {
+    "steps": 6,
+    "probe_direction_selected": "NEGATIVE",
+    "saturation_events_during_probe": 0,
+    "initial_rho_K": 3.0,
+    "final_rho_K": 1.2548,
+    "final_k_env_min": [
+      196.27,
+      186.27
+    ],
+    "final_k_env_max": [
+      243.73,
+      233.73
+    ],
+    "stiffness_id_event": {
+      "updated": true,
+      "status": "UPDATED",
+      "psi_u_exact": "2731/432000",
+      "psi_u_float": 0.00632175925925926,
+      "eps_k_exact": "64800/2731",
+      "eps_k_float": 23.727572317832294,
+      "delta2_y_exact": [
+        "30041/21600",
+        "19117/14400"
+      ],
+      "k_env_min_new": [
+        "536020/2731",
+        "508710/2731"
+      ],
+      "k_env_max_new": [
+        "665620/2731",
+        "638310/2731"
+      ],
+      "k_env_min_float": [
+        196.27242768216772,
+        186.27242768216772
+      ],
+      "k_env_max_float": [
+        243.72757231783228,
+        233.72757231783228
+      ],
+      "rho_K_new_exact": "21277/16957",
+      "rho_K_new_float": 1.2547620451730848,
+      "reason": "W=3 stiffness interval contracted via Theorem 4."
+    },
+    "fraction_cert_pass_rate": 1.0,
+    "false_safe_count": 0
+  },
+  "test_D_30step_three_mode_stress": {
+    "total_steps": 30,
+    "mode_counts": {
+      "MODE_1_NORMAL": 20,
+      "MODE_2_MICROPROBE": 2,
+      "MODE_3_ABSTAIN": 8
+    },
+    "mode_transitions": [
+      "k=6: MODE_1_NORMAL -> MODE_2_MICROPROBE (LOOKAHEAD_TRIGGER_PROBE_STEP1_NEGATIVE)",
+      "k=8: MODE_2_MICROPROBE -> MODE_1_NORMAL (POST_PROBE_RECOVERED_TO_MODE1_NEGATIVE)",
+      "k=22: MODE_1_NORMAL -> MODE_3_ABSTAIN (PHI_NOW_NEGATIVE_BLIND_ZONE)"
+    ],
+    "crush_count": 0,
+    "slip_count": 0,
+    "false_safe_count": 0,
+    "fraction_cert_pass_rate": 1.0,
+    "initial_rho_K": 3.0,
+    "final_rho_K": 1.2261,
+    "final_k_env_min": [
+      212.25,
+      196.33
+    ],
+    "final_k_env_max": [
+      256.63,
+      240.71
+    ],
+    "stiffness_id_events": [
+      {
+        "step": 8,
+        "updated": true,
+        "status": "UPDATED",
+        "psi_u_exact": "9733/1440000",
+        "psi_u_float": 0.006759027777777778,
+        "eps_k_exact": "216000/9733",
+        "eps_k_float": 22.19254084043974,
+        "delta2_y_exact": [
+          "228179/144000",
+          "106343/72000"
+        ],
+        "k_env_min_new": [
+          "2065790/9733",
+          "1910860/9733"
+        ],
+        "k_env_max_new": [
+          "2497790/9733",
+          "2342860/9733"
+        ],
+        "k_env_min_float": [
+          212.2459673276482,
+          196.32795643686427
+        ],
+        "k_env_max_float": [
+          256.63104900852767,
+          240.71303811774376
+        ],
+        "rho_K_new_exact": "117143/95543",
+        "rho_K_new_float": 1.2260762169913024,
+        "reason": "W=3 stiffness interval contracted via Theorem 4."
+      }
+    ],
+    "mean_step_time_ms": 18.161,
+    "p95_step_time_ms": 23.71
+  },
+  "artifacts_sha256": {
+    "frozen_config.json": "ca8f7b1442a60e9433384e16f9381fa41384b461ef8590bb83b3e7fa4ce912bf",
+    "test_C_negative_microprobe.csv": "0720e56ceb73b5613849fcecf4843f9939d79a0a5931d9d279600f04237ca4b4",
+    "test_D_30step_stress.csv": "c4443fedd8973f3fb0cc8a7245f79a000e974c2eea486b4bfd0da252ddeb37af",
+    "verification_log.jsonl": "c59d9df06183be817f2feeac832a8d2c8a30fdf2880c7005f50eef1a959549a2",
+    "stiffness_id.py": "fc4a5b01eb9515d65973ed1995fe2ba095b6dbf1d78eb088487404b755a8e98b",
+    "shield_proto.py": "279f59c31a3bd1377c0853d13aaac3e696dbcd91615e49e3ea2aa1bf2c24da5a",
+    "exact_cert.py": "32c1b9bc6070e042c849fcc8edf222594a0c880799bfb4ed3b1dc925fefb3ed3",
+    "minimal_contact.py": "d8d84608ec0cd595f3b96589d13617e0fc17fe8a992c3163d364b79d9affe1c1",
+    "test_theorem5_runtime.py": "f0a0cf598e294676681386bd3429788fb256a8cac3d1cc2d3f506dd0ec8e7a89"
+  }
+}

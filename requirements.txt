@@ -1,0 +1,8 @@
+# Verified frozen dependencies for CT-Shield v1.0 (Python 3.12)
+# Note: Core verifier modules (src/verifier/exact_cert.py, src/observers/stiffness_id.py,
+# src/cbf/friction_cone.py, src/models/coupled_array.py) require ZERO third-party packages
+# and run strictly on the Python standard library (fractions.Fraction).
+numpy==2.5.4
+scipy==1.18.1
+highspy==1.16.1
+matplotlib==3.11.2

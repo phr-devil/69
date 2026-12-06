@@ -1,0 +1,260 @@
+{
+  "run_id": "run07b_real_hardware_unitac",
+  "timestamp_utc": "2026-12-06T03:07:07.294454+00:00",
+  "status": "COMPLETED",
+  "data_source_type": "REAL_HARDWARE_RAW_LOG",
+  "stdlib_isolated_core_modules": true,
+  "legacy_9_regressions": {
+    "total_tests_run": 9,
+    "failures": 0,
+    "errors": 0,
+    "all_passed": true
+  },
+  "dataset_schema_summary": {
+    "dataset_name": "UniTac-NV Dataset",
+    "total_csv_files": 28,
+    "sensors": [
+      "papillarray (3x3x3 force + 3x3x3 disp)",
+      "xela (4x6x3 raw Hall)"
+    ],
+    "ground_truth": "Synchronized 6-axis FT [Fx, Fy, Fz, Tx, Ty, Tz] @ ~100 Hz (audited @ 25 Hz, dt=40ms)"
+  },
+  "calibration_summary_pla_only": {
+    "calibration_folders": [
+      "circular_PLA",
+      "square_PLA"
+    ],
+    "calibration_episodes": 16,
+    "calibration_frames": 720,
+    "fitted_normal_gain_g_n": 0.7242,
+    "fitted_crosstalk_cx_cy": [
+      0.4538,
+      0.2789
+    ],
+    "fitted_hysteresis_c_z": 0.2354,
+    "fitted_normal_bias_b_n": 0.33,
+    "fitted_R_tau": [
+      [
+        -2.0718,
+        -1.1714
+      ],
+      [
+        -0.4937,
+        1.2943
+      ]
+    ],
+    "pac_q99_total_fn_err_N": 1.3002,
+    "pac_q99_total_ftx_err_N": 1.0474,
+    "pac_q99_total_fty_err_N": 1.0731,
+    "per_taxel_delta_n_N": 0.1445,
+    "per_taxel_delta_tau_N": 0.1192,
+    "fs_ref_single_taxel_N": 6.95
+  },
+  "test_A_PLA_unseen_geom": {
+    "envelope_coverage": {
+      "evaluated_frames": 916,
+      "fn_total_coverage_rate": 0.9651,
+      "ftx_total_coverage_rate": 0.9574,
+      "fty_total_coverage_rate": 0.9716,
+      "joint_3d_coverage_rate": 0.9258,
+      "fraction_cert_pass_rate": 1.0,
+      "false_safe_count": 0,
+      "by_folder": {
+        "arbitrary_obj": {
+          "split": "TestA_PLA_UnseenGeom",
+          "folder": "arbitrary_obj",
+          "frames": 664,
+          "fn_coverage": 0.9654,
+          "ftx_coverage": 0.9428,
+          "fty_coverage": 0.9608,
+          "joint_3d_coverage": 0.9127
+        },
+        "hexagonal_PLA": {
+          "split": "TestA_PLA_UnseenGeom",
+          "folder": "hexagonal_PLA",
+          "frames": 252,
+          "fn_coverage": 0.9643,
+          "ftx_coverage": 0.996,
+          "fty_coverage": 1.0,
+          "joint_3d_coverage": 0.9603
+        }
+      }
+    },
+    "saturation_ablation": {
+      "RAW_UNMODIFIED": {
+        "split": "TestA_PLA_UnseenGeom",
+        "signal_mode": "RAW_UNMODIFIED",
+        "y_n_cap_N": "RAW_UNMODIFIED",
+        "total_frames": 990,
+        "saturated_frame_rate": 0.0,
+        "safe_rate": 0.0222,
+        "corrected_rate": 0.897,
+        "abstain_fallback_rate": 0.0808,
+        "certified_safe_rate": 0.9192,
+        "fraction_cert_pass_rate": 1.0,
+        "false_safe_count": 0,
+        "mean_step_ms": 12.508,
+        "p95_step_ms": 18.36
+      },
+      "ARTIFICIAL_70PCT_FS": {
+        "split": "TestA_PLA_UnseenGeom",
+        "signal_mode": "ARTIFICIAL_70PCT_FS",
+        "y_n_cap_N": 4.865,
+        "total_frames": 990,
+        "saturated_frame_rate": 0.1859,
+        "safe_rate": 0.0222,
+        "corrected_rate": 0.7737,
+        "abstain_fallback_rate": 0.204,
+        "certified_safe_rate": 0.796,
+        "fraction_cert_pass_rate": 1.0,
+        "false_safe_count": 0,
+        "mean_step_ms": 12.127,
+        "p95_step_ms": 16.676
+      },
+      "ARTIFICIAL_50PCT_FS": {
+        "split": "TestA_PLA_UnseenGeom",
+        "signal_mode": "ARTIFICIAL_50PCT_FS",
+        "y_n_cap_N": 3.475,
+        "total_frames": 990,
+        "saturated_frame_rate": 0.3444,
+        "safe_rate": 0.0263,
+        "corrected_rate": 0.9051,
+        "abstain_fallback_rate": 0.0687,
+        "certified_safe_rate": 0.9313,
+        "fraction_cert_pass_rate": 1.0,
+        "false_safe_count": 0,
+        "mean_step_ms": 12.776,
+        "p95_step_ms": 19.78
+      }
+    },
+    "early_warning_lead_time": {
+      "danger_episodes_evaluated": 20,
+      "ct_shield": {
+        "early_warning_rate": 1.0,
+        "late_warning_rate": 0.0,
+        "missed_detection_rate": 0.0,
+        "mean_lead_frames": 21,
+        "mean_lead_ms": 840.0
+      },
+      "ekf_cbf": {
+        "early_warning_rate": 0.15,
+        "late_warning_rate": 0.85,
+        "missed_detection_rate": 0.0,
+        "mean_lead_frames": -3.3,
+        "mean_lead_ms": -132.0
+      }
+    }
+  },
+  "test_B_TPU_mismatch": {
+    "envelope_coverage": {
+      "evaluated_frames": 810,
+      "fn_total_coverage_rate": 0.9988,
+      "ftx_total_coverage_rate": 0.984,
+      "fty_total_coverage_rate": 0.9975,
+      "joint_3d_coverage_rate": 0.9815,
+      "fraction_cert_pass_rate": 1.0,
+      "false_safe_count": 0,
+      "by_folder": {
+        "circular_TPU": {
+          "split": "TestB_TPU_Mismatch",
+          "folder": "circular_TPU",
+          "frames": 270,
+          "fn_coverage": 0.9963,
+          "ftx_coverage": 1.0,
+          "fty_coverage": 1.0,
+          "joint_3d_coverage": 0.9963
+        },
+        "hexagonal_TPU": {
+          "split": "TestB_TPU_Mismatch",
+          "folder": "hexagonal_TPU",
+          "frames": 270,
+          "fn_coverage": 1.0,
+          "ftx_coverage": 0.9704,
+          "fty_coverage": 0.9963,
+          "joint_3d_coverage": 0.9667
+        },
+        "square_TPU": {
+          "split": "TestB_TPU_Mismatch",
+          "folder": "square_TPU",
+          "frames": 270,
+          "fn_coverage": 1.0,
+          "ftx_coverage": 0.9815,
+          "fty_coverage": 0.9963,
+          "joint_3d_coverage": 0.9815
+        }
+      }
+    },
+    "saturation_ablation": {
+      "RAW_UNMODIFIED": {
+        "split": "TestB_TPU_Mismatch",
+        "signal_mode": "RAW_UNMODIFIED",
+        "y_n_cap_N": "RAW_UNMODIFIED",
+        "total_frames": 810,
+        "saturated_frame_rate": 0.0,
+        "safe_rate": 0.0457,
+        "corrected_rate": 0.9543,
+        "abstain_fallback_rate": 0.0,
+        "certified_safe_rate": 1.0,
+        "fraction_cert_pass_rate": 1.0,
+        "false_safe_count": 0,
+        "mean_step_ms": 13.416,
+        "p95_step_ms": 17.516
+      },
+      "ARTIFICIAL_70PCT_FS": {
+        "split": "TestB_TPU_Mismatch",
+        "signal_mode": "ARTIFICIAL_70PCT_FS",
+        "y_n_cap_N": 4.865,
+        "total_frames": 810,
+        "saturated_frame_rate": 0.0,
+        "safe_rate": 0.0457,
+        "corrected_rate": 0.9543,
+        "abstain_fallback_rate": 0.0,
+        "certified_safe_rate": 1.0,
+        "fraction_cert_pass_rate": 1.0,
+        "false_safe_count": 0,
+        "mean_step_ms": 13.353,
+        "p95_step_ms": 17.029
+      },
+      "ARTIFICIAL_50PCT_FS": {
+        "split": "TestB_TPU_Mismatch",
+        "signal_mode": "ARTIFICIAL_50PCT_FS",
+        "y_n_cap_N": 3.475,
+        "total_frames": 810,
+        "saturated_frame_rate": 0.1494,
+        "safe_rate": 0.0333,
+        "corrected_rate": 0.9667,
+        "abstain_fallback_rate": 0.0,
+        "certified_safe_rate": 1.0,
+        "fraction_cert_pass_rate": 1.0,
+        "false_safe_count": 0,
+        "mean_step_ms": 13.399,
+        "p95_step_ms": 17.112
+      }
+    },
+    "early_warning_lead_time": {
+      "danger_episodes_evaluated": 5,
+      "ct_shield": {
+        "early_warning_rate": 1.0,
+        "late_warning_rate": 0.0,
+        "missed_detection_rate": 0.0,
+        "mean_lead_frames": 9,
+        "mean_lead_ms": 360.0
+      },
+      "ekf_cbf": {
+        "early_warning_rate": 0.0,
+        "late_warning_rate": 0.4,
+        "missed_detection_rate": 0.6,
+        "mean_lead_frames": -22.5,
+        "mean_lead_ms": -900.0
+      }
+    }
+  },
+  "artifacts_sha256": {
+    "frozen_config.json": "f0c4d8ccdcd9086b287941caa8fddb9bb1b26a02d48134a0b2acc15140c91a1c",
+    "audit_coverage_by_folder.csv": "7bb9e5519f5e25367b0d909f966143c09a77c750f8a04b94c814671a70aa0b29",
+    "audit_saturation_raw_vs_artificial.csv": "a32a9d5c9dab3d483e95dad72fbf94e8ffe9a90da4dc055e29788ad0d4ad7aed",
+    "audit_early_warning_ct_vs_ekf.csv": "9c894f064f83f537a1fb4a01ee39658ce01a45806a7e6d6207d9e60c4941b0f3",
+    "verification_log.jsonl": "2eafb25c92eec813af113ae87290daec80cf6fa2b48d4cab644e7f32990046ea",
+    "unitac_loader.py": "a182bc312db880e1b457fc462371b165209592c6710ad4f6b8b663a63ca9e85c"
+  }
+}

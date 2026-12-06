@@ -1,0 +1,7 @@
+split,signal_mode,y_n_cap_N,total_frames,saturated_frame_rate,safe_rate,corrected_rate,abstain_fallback_rate,certified_safe_rate,fraction_cert_pass_rate,false_safe_count,mean_step_ms,p95_step_ms
+TestA_PLA_UnseenGeom,RAW_UNMODIFIED,RAW_UNMODIFIED,990,0.0,0.0222,0.897,0.0808,0.9192,1.0,0,12.508,18.36
+TestA_PLA_UnseenGeom,ARTIFICIAL_70PCT_FS,4.865,990,0.1859,0.0222,0.7737,0.204,0.796,1.0,0,12.127,16.676
+TestA_PLA_UnseenGeom,ARTIFICIAL_50PCT_FS,3.475,990,0.3444,0.0263,0.9051,0.0687,0.9313,1.0,0,12.776,19.78
+TestB_TPU_Mismatch,RAW_UNMODIFIED,RAW_UNMODIFIED,810,0.0,0.0457,0.9543,0.0,1.0,1.0,0,13.416,17.516
+TestB_TPU_Mismatch,ARTIFICIAL_70PCT_FS,4.865,810,0.0,0.0457,0.9543,0.0,1.0,1.0,0,13.353,17.029
+TestB_TPU_Mismatch,ARTIFICIAL_50PCT_FS,3.475,810,0.1494,0.0333,0.9667,0.0,1.0,1.0,0,13.399,17.112

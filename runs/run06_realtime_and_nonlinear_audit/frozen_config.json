@@ -1,0 +1,38 @@
+{
+  "run_id": "run06_realtime_and_nonlinear_audit",
+  "timestamp_utc": "2026-12-04T14:58:35.379881+00:00",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "highspy_version": "1.16.1",
+  "stdlib_isolated_verifier": true,
+  "tau_fb_ms": 50.0,
+  "task1_N_grid": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "task1_M_grid": [
+    8,
+    16
+  ],
+  "task1_W": 3,
+  "task2_N": 8,
+  "task2_M": 8,
+  "task2_steps": 30,
+  "task2_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "task2_shock_scales": [
+    1.0,
+    1.6
+  ]
+}

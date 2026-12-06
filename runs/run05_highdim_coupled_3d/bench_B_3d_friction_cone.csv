@@ -1,0 +1,3 @@
+M,c_M_exact,c_M_float,soundness_proof_passed,tested_points,false_safe_count,empirical_conservatism_loss_pct,theoretical_loss_pct,loss_gap_pct,max_normal_denominator
+8,9237/10000,0.9237,True,720,0,7.63,7.612,0.018,985
+16,9807/10000,0.9807,True,720,0,1.93,1.9215,0.0085,39937

@@ -1,0 +1,175 @@
+{
+  "run_id": "run03_active_microprobe",
+  "timestamp_utc": "2026-12-04T11:36:28.921140+00:00",
+  "status": "COMPLETED",
+  "stdlib_isolated_verifier_and_stiffness_id": true,
+  "exp1_ts3_regression": {
+    "tests_run": 3,
+    "failures": 0,
+    "errors": 0,
+    "passed": true,
+    "test_A_blind_probe_nullspace_passed": true,
+    "test_B_counterexample_A_escape_passed": true,
+    "test_B_exact_K_id": [
+      "152",
+      "248"
+    ],
+    "test_B_exact_rho_K": "31/19",
+    "test_B_exact_Phi_post_probe": "7/19"
+  },
+  "exp2_closed_loop_ab_rhoK3": {
+    "ekf_cbf_point": {
+      "total_steps": 20,
+      "crush_steps": 11,
+      "crush_rate": 0.55,
+      "slip_steps": 0,
+      "slip_rate": 0.0,
+      "abstain_steps": 0,
+      "abstain_rate": 0.0,
+      "microprobe_steps": 0,
+      "active_control_steps": 0,
+      "active_safe_steps": 0,
+      "active_corrected_steps": 0,
+      "final_rho_K": 3.0,
+      "final_k_env_min": [
+        100.0,
+        100.0
+      ],
+      "final_k_env_max": [
+        300.0,
+        300.0
+      ],
+      "stiffness_id_events": [],
+      "fraction_cert_pass_rate": null,
+      "false_safe_count": 0,
+      "mean_step_time_ms": 0.0
+    },
+    "passive_ct_shield_W3": {
+      "total_steps": 20,
+      "crush_steps": 0,
+      "crush_rate": 0.0,
+      "slip_steps": 0,
+      "slip_rate": 0.0,
+      "abstain_steps": 7,
+      "abstain_rate": 0.35,
+      "microprobe_steps": 0,
+      "active_control_steps": 13,
+      "active_safe_steps": 8,
+      "active_corrected_steps": 5,
+      "final_rho_K": 3.0,
+      "final_k_env_min": [
+        100.0,
+        100.0
+      ],
+      "final_k_env_max": [
+        300.0,
+        300.0
+      ],
+      "stiffness_id_events": [],
+      "fraction_cert_pass_rate": 1.0,
+      "false_safe_count": 0,
+      "mean_step_time_ms": 15.778
+    },
+    "active_ct_shield_W3_microprobe": {
+      "total_steps": 20,
+      "crush_steps": 0,
+      "crush_rate": 0.0,
+      "slip_steps": 0,
+      "slip_rate": 0.0,
+      "abstain_steps": 4,
+      "abstain_rate": 0.2,
+      "microprobe_steps": 4,
+      "active_control_steps": 12,
+      "active_safe_steps": 8,
+      "active_corrected_steps": 4,
+      "final_rho_K": 1.5935,
+      "final_k_env_min": [
+        169.56,
+        193.1
+      ],
+      "final_k_env_max": [
+        270.19,
+        293.73
+      ],
+      "stiffness_id_events": [
+        {
+          "step": 2,
+          "updated": true,
+          "status": "UPDATED",
+          "psi_u_exact": "-9/6400",
+          "psi_u_float": -0.00140625,
+          "eps_k_exact": "320/3",
+          "eps_k_float": 106.66666666666667,
+          "delta2_y_exact": [
+            "-111/400",
+            "-1099/3200"
+          ],
+          "k_env_min_new": [
+            "100/1",
+            "1238/9"
+          ],
+          "k_env_max_new": [
+            "300/1",
+            "300/1"
+          ],
+          "k_env_min_float": [
+            100.0,
+            137.55555555555554
+          ],
+          "k_env_max_float": [
+            300.0,
+            300.0
+          ],
+          "rho_K_new_exact": "3/1",
+          "rho_K_new_float": 3.0,
+          "reason": "W=3 stiffness interval contracted via Theorem 4."
+        },
+        {
+          "step": 6,
+          "updated": true,
+          "status": "UPDATED",
+          "psi_u_exact": "-25757/8640000",
+          "psi_u_float": -0.0029811342592592593,
+          "eps_k_exact": "1296000/25757",
+          "eps_k_float": 50.316418837597546,
+          "delta2_y_exact": [
+            "-23597/36000",
+            "-626971/864000"
+          ],
+          "k_env_min_new": [
+            "4367280/25757",
+            "4973710/25757"
+          ],
+          "k_env_max_new": [
+            "6959280/25757",
+            "7565710/25757"
+          ],
+          "k_env_min_float": [
+            169.55701362736343,
+            193.10129285242846
+          ],
+          "k_env_max_float": [
+            270.1898513025585,
+            293.73413052762356
+          ],
+          "rho_K_new_exact": "28997/18197",
+          "rho_K_new_float": 1.5935044238061218,
+          "reason": "W=3 stiffness interval contracted via Theorem 4."
+        }
+      ],
+      "fraction_cert_pass_rate": 1.0,
+      "false_safe_count": 0,
+      "mean_step_time_ms": 16.271
+    }
+  },
+  "artifacts_sha256": {
+    "frozen_config.json": "68bad504be9766aef96d6276fd2802a8741c479e931a262e53cc426432fd2afe",
+    "closed_loop_ab_comparison.csv": "aef47b51fcb40980d15c6a3fccdbce87ccaf27ad32b3e2dedb4de4f9e123de74",
+    "verification_log.jsonl": "df53d200b4e1e143e7b952ea8b5a1e4d035ee65302100b70811181398b3cbf77",
+    "stiffness_id.py": "e5248891c6814c71ef2790fb958b79492f8274d042b1cbe8cde10ab767d46664",
+    "shield_proto.py": "afc2cea0893906aeb1a12316da3ec031c21a837d21bf863435ff3d8c82838594",
+    "exact_cert.py": "32c1b9bc6070e042c849fcc8edf222594a0c880799bfb4ed3b1dc925fefb3ed3",
+    "minimal_contact.py": "d8d84608ec0cd595f3b96589d13617e0fc17fe8a992c3163d364b79d9affe1c1",
+    "test_theorem4_microprobe.py": "597d7c8369bdd391164e6c7436c07d925e0c71c139012e924af560e2ad190d25"
+  }
+}

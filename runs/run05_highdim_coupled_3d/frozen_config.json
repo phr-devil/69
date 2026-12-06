@@ -1,0 +1,22 @@
+{
+  "run_id": "run05_highdim_coupled_3d",
+  "timestamp_utc": "2026-12-04T14:40:56.256703+00:00",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "stdlib_isolated_core_modules": true,
+  "tau_fb_ms": 50.0,
+  "N_grid": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "W": 3,
+  "M_grid": [
+    8,
+    16
+  ],
+  "dual_modes": [
+    "full_lp",
+    "box_shared_dual"
+  ]
+}

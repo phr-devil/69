@@ -1,0 +1,17 @@
+sat_level,traj_id,object,event_type,event_first_step,ct_warn_step,ct_lead_frames,ct_lead_ms,ekf_warn_step,ekf_lead_frames,ekf_lead_ms
+FS_100pct_raw,TEST_SLIP_01,ObjD_SmoothBottle,slip_onset,15,3,12,240.0,13,2,40.0
+FS_100pct_raw,TEST_SLIP_02,ObjE_PaintedCan,slip_onset,17,3,14,280.0,16,1,20.0
+FS_100pct_raw,TEST_SLIP_03,ObjF_GlassJar,slip_onset,16,2,14,280.0,15,1,20.0
+FS_100pct_raw,TEST_SLIP_04,ObjG_CardboardBox,slip_onset,15,12,3,60.0,13,2,40.0
+FS_100pct_raw,TEST_OVLD_01,ObjD_SmoothBottle,overload_onset,5,4,1,20.0,5,0,0.0
+FS_100pct_raw,TEST_OVLD_02,ObjE_PaintedCan,overload_onset,3,2,1,20.0,2,1,20.0
+FS_100pct_raw,TEST_OVLD_03,ObjF_GlassJar,overload_onset,3,2,1,20.0,3,0,0.0
+FS_100pct_raw,TEST_OVLD_04,ObjG_CardboardBox,overload_onset,6,4,2,40.0,5,1,20.0
+FS_70pct_sat,TEST_SLIP_01,ObjD_SmoothBottle,slip_onset,15,7,8,160.0,13,2,40.0
+FS_70pct_sat,TEST_SLIP_02,ObjE_PaintedCan,slip_onset,17,15,2,40.0,16,1,20.0
+FS_70pct_sat,TEST_SLIP_03,ObjF_GlassJar,slip_onset,16,12,4,80.0,15,1,20.0
+FS_70pct_sat,TEST_SLIP_04,ObjG_CardboardBox,slip_onset,15,12,3,60.0,13,2,40.0
+FS_70pct_sat,TEST_OVLD_01,ObjD_SmoothBottle,overload_onset,5,4,1,20.0,5,0,0.0
+FS_70pct_sat,TEST_OVLD_02,ObjE_PaintedCan,overload_onset,3,2,1,20.0,3,0,0.0
+FS_70pct_sat,TEST_OVLD_03,ObjF_GlassJar,overload_onset,3,2,1,20.0,3,0,0.0
+FS_70pct_sat,TEST_OVLD_04,ObjG_CardboardBox,overload_onset,6,4,2,40.0,6,0,0.0

@@ -1,0 +1,26 @@
+# Raw hardware datasets (keep README.md only)
+data/raw_hardware/*
+!data/raw_hardware/README.md
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Large binary / scientific data formats
+*.h5
+*.hdf5
+*.bag
+*.mcap
+*.zip
+*.tar.gz
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

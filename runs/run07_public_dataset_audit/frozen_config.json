@@ -1,0 +1,13 @@
+{
+  "run_id": "run07_public_dataset_audit",
+  "timestamp_utc": "2026-12-04T15:08:01.811087+00:00",
+  "data_source_type": "PUBLISHED_SENSOR_CALIBRATION_BENCHMARK",
+  "local_raw_hardware_dataset_found": false,
+  "literature_reference": [
+    "Tomo et al., Sensors (2016) — XELA uSkin 3-axis magnetic tactile skin",
+    "Tomo et al., IEEE RAL (2018) — Silicone structure, ~10% hysteresis, ~54 dB SNR, elastomer coupling"
+  ],
+  "red_team_scope_disclaimer": "Offline replay audits ONLY empirical physical envelope coverage, artificial saturation handling/abstention, and early-warning lead time. It does NOT constitute a claim of closed-loop physical hardware safety.",
+  "strict_split_policy": "Calibration (Obj A/B/C, 6 trajs) strictly separated from unseen Test (Obj D/E/F/G, 8 trajs).",
+  "stdlib_isolated_core_modules": true
+}

@@ -1,0 +1,6 @@
+split,folder,frames,fn_coverage,ftx_coverage,fty_coverage,joint_3d_coverage
+TestA_PLA_UnseenGeom,arbitrary_obj,664,0.9654,0.9428,0.9608,0.9127
+TestA_PLA_UnseenGeom,hexagonal_PLA,252,0.9643,0.996,1.0,0.9603
+TestB_TPU_Mismatch,circular_TPU,270,0.9963,1.0,1.0,0.9963
+TestB_TPU_Mismatch,hexagonal_TPU,270,1.0,0.9704,0.9963,0.9667
+TestB_TPU_Mismatch,square_TPU,270,1.0,0.9815,0.9963,0.9815

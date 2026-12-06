@@ -1,0 +1,354 @@
+{
+  "run_id": "run07b_real_hardware_unitac",
+  "timestamp_utc": "2026-12-06T03:07:07.292451+00:00",
+  "data_source_type": "REAL_HARDWARE_RAW_LOG",
+  "dataset_schema": {
+    "dataset_name": "UniTac-NV Dataset",
+    "data_source_type": "REAL_HARDWARE_RAW_LOG",
+    "root_path": "D:\\Antigravity\\69\\data\\raw_hardware\\UniTac-NV Dataset",
+    "total_csv_files": 28,
+    "folders": {
+      "arbitrary_obj": {
+        "papillarray": {
+          "file_count": 8,
+          "files": [
+            "papil_arbitrary_1.csv",
+            "papil_arbitrary_2.csv",
+            "papil_arbitrary_3.csv",
+            "papil_arbitrary_4.csv",
+            "papil_arbitrary_5.csv",
+            "papil_arbitrary_6.csv",
+            "papil_arbitrary_7.csv",
+            "papil_arbitrary_8.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            3,
+            3,
+            3
+          ]
+        },
+        "xela": {
+          "file_count": 8,
+          "files": [
+            "xela_arbitrary_1.csv",
+            "xela_arbitrary_2.csv",
+            "xela_arbitrary_3.csv",
+            "xela_arbitrary_4.csv",
+            "xela_arbitrary_5.csv",
+            "xela_arbitrary_6.csv",
+            "xela_arbitrary_7.csv",
+            "xela_arbitrary_8.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            4,
+            6,
+            3
+          ]
+        }
+      },
+      "circular_PLA": {
+        "papillarray": {
+          "file_count": 1,
+          "files": [
+            "sensor_data_20250203_143005.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            3,
+            3,
+            3
+          ]
+        },
+        "xela": {
+          "file_count": 1,
+          "files": [
+            "sensor_data_20250203_145411.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            4,
+            6,
+            3
+          ]
+        }
+      },
+      "circular_TPU": {
+        "papillarray": {
+          "file_count": 1,
+          "files": [
+            "sensor_data_20250202_220324.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            3,
+            3,
+            3
+          ]
+        },
+        "xela": {
+          "file_count": 1,
+          "files": [
+            "sensor_data_20250202_192418.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            4,
+            6,
+            3
+          ]
+        }
+      },
+      "hexagonal_PLA": {
+        "papillarray": {
+          "file_count": 1,
+          "files": [
+            "sensor_data_20250203_135003.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            3,
+            3,
+            3
+          ]
+        },
+        "xela": {
+          "file_count": 1,
+          "files": [
+            "sensor_data_20250203_154424.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            4,
+            6,
+            3
+          ]
+        }
+      },
+      "hexagonal_TPU": {
+        "papillarray": {
+          "file_count": 1,
+          "files": [
+            "sensor_data_20250202_174333.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            3,
+            3,
+            3
+          ]
+        },
+        "xela": {
+          "file_count": 1,
+          "files": [
+            "sensor_data_20250202_185729.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            4,
+            6,
+            3
+          ]
+        }
+      },
+      "square_PLA": {
+        "papillarray": {
+          "file_count": 1,
+          "files": [
+            "sensor_data_20250204_144331.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            3,
+            3,
+            3
+          ]
+        },
+        "xela": {
+          "file_count": 1,
+          "files": [
+            "sensor_data_20250203_162435.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            4,
+            6,
+            3
+          ]
+        }
+      },
+      "square_TPU": {
+        "papillarray": {
+          "file_count": 1,
+          "files": [
+            "sensor_data_20250202_213902.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            3,
+            3,
+            3
+          ]
+        },
+        "xela": {
+          "file_count": 1,
+          "files": [
+            "sensor_data_20250202_210726.csv"
+          ],
+          "columns": [
+            "time",
+            "seq",
+            "sensor_matrix(force)",
+            "sensor_matrix(displacement)",
+            "FT",
+            "end_effector_pose"
+          ],
+          "sensor_matrix_shape": [
+            4,
+            6,
+            3
+          ]
+        }
+      }
+    }
+  },
+  "strict_split": {
+    "calibration": [
+      "circular_PLA",
+      "square_PLA"
+    ],
+    "test_A_same_material_unseen_geom": [
+      "hexagonal_PLA",
+      "arbitrary_obj"
+    ],
+    "test_B_cross_material_tpu": [
+      "circular_TPU",
+      "square_TPU",
+      "hexagonal_TPU"
+    ]
+  },
+  "calibration_fit_summary": {
+    "calibration_folders": [
+      "circular_PLA",
+      "square_PLA"
+    ],
+    "calibration_episodes": 16,
+    "calibration_frames": 720,
+    "fitted_normal_gain_g_n": 0.7242,
+    "fitted_crosstalk_cx_cy": [
+      0.4538,
+      0.2789
+    ],
+    "fitted_hysteresis_c_z": 0.2354,
+    "fitted_normal_bias_b_n": 0.33,
+    "fitted_R_tau": [
+      [
+        -2.0718,
+        -1.1714
+      ],
+      [
+        -0.4937,
+        1.2943
+      ]
+    ],
+    "pac_q99_total_fn_err_N": 1.3002,
+    "pac_q99_total_ftx_err_N": 1.0474,
+    "pac_q99_total_fty_err_N": 1.0731,
+    "per_taxel_delta_n_N": 0.1445,
+    "per_taxel_delta_tau_N": 0.1192,
+    "fs_ref_single_taxel_N": 6.95
+  },
+  "red_team_disclaimer": "Offline replay on real UniTac-NV hardware logs audits empirical envelope coverage, saturation handling, and early-warning lead time ONLY. It does NOT constitute a claim of closed-loop physical hardware safety."
+}

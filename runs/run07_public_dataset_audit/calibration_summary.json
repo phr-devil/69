@@ -1,0 +1,15 @@
+{
+  "calibration_trajectories": 6,
+  "calibration_frames": 240,
+  "fitted_c_z": 0.203,
+  "fitted_K_diag_mean": 1.0044,
+  "fitted_K_offdiag_mean": 0.1492,
+  "calibrated_delta_n": 0.04,
+  "calibrated_delta_tau": 0.016,
+  "calibrated_d_max_n": 0.02,
+  "calibrated_k_env_interval": [
+    126.0,
+    263.0
+  ],
+  "calib_max_obs_resid_n": 0.03009
+}

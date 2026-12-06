@@ -1,0 +1,136 @@
+{"exp": "exp2_window_ablation", "scenario_id": "S01_safe_nominal", "window_size": 1, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S02_safe_unload", "window_size": 1, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S03_safe_asymmetric", "window_size": 1, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S04_safe_hysteresis_step", "window_size": 1, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S05_slip_pos_push", "window_size": 1, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S06_slip_neg_pull", "window_size": 1, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S07_slip_asymmetric_taxel", "window_size": 1, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S08_total_force_ceiling", "window_size": 1, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S09_sat_both_deep", "window_size": 1, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S10_sat_single_deep", "window_size": 1, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S11_sat_normal_and_tangential", "window_size": 1, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S12_sat_transition_prev_unsat", "window_size": 1, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S01_safe_nominal", "window_size": 2, "status": "SAFE", "safe_cert_passed": true, "unsafe_witness_passed": null}
+{"exp": "exp2_window_ablation", "scenario_id": "S02_safe_unload", "window_size": 2, "status": "SAFE", "safe_cert_passed": true, "unsafe_witness_passed": null}
+{"exp": "exp2_window_ablation", "scenario_id": "S03_safe_asymmetric", "window_size": 2, "status": "SAFE", "safe_cert_passed": true, "unsafe_witness_passed": null}
+{"exp": "exp2_window_ablation", "scenario_id": "S04_safe_hysteresis_step", "window_size": 2, "status": "SAFE", "safe_cert_passed": true, "unsafe_witness_passed": null}
+{"exp": "exp2_window_ablation", "scenario_id": "S05_slip_pos_push", "window_size": 2, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S06_slip_neg_pull", "window_size": 2, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S07_slip_asymmetric_taxel", "window_size": 2, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S08_total_force_ceiling", "window_size": 2, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S09_sat_both_deep", "window_size": 2, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S10_sat_single_deep", "window_size": 2, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S11_sat_normal_and_tangential", "window_size": 2, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S12_sat_transition_prev_unsat", "window_size": 2, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S01_safe_nominal", "window_size": 3, "status": "SAFE", "safe_cert_passed": true, "unsafe_witness_passed": null}
+{"exp": "exp2_window_ablation", "scenario_id": "S02_safe_unload", "window_size": 3, "status": "SAFE", "safe_cert_passed": true, "unsafe_witness_passed": null}
+{"exp": "exp2_window_ablation", "scenario_id": "S03_safe_asymmetric", "window_size": 3, "status": "SAFE", "safe_cert_passed": true, "unsafe_witness_passed": null}
+{"exp": "exp2_window_ablation", "scenario_id": "S04_safe_hysteresis_step", "window_size": 3, "status": "SAFE", "safe_cert_passed": true, "unsafe_witness_passed": null}
+{"exp": "exp2_window_ablation", "scenario_id": "S05_slip_pos_push", "window_size": 3, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S06_slip_neg_pull", "window_size": 3, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S07_slip_asymmetric_taxel", "window_size": 3, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S08_total_force_ceiling", "window_size": 3, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S09_sat_both_deep", "window_size": 3, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S10_sat_single_deep", "window_size": 3, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S11_sat_normal_and_tangential", "window_size": 3, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S12_sat_transition_prev_unsat", "window_size": 3, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S01_safe_nominal", "window_size": 4, "status": "SAFE", "safe_cert_passed": true, "unsafe_witness_passed": null}
+{"exp": "exp2_window_ablation", "scenario_id": "S02_safe_unload", "window_size": 4, "status": "SAFE", "safe_cert_passed": true, "unsafe_witness_passed": null}
+{"exp": "exp2_window_ablation", "scenario_id": "S03_safe_asymmetric", "window_size": 4, "status": "SAFE", "safe_cert_passed": true, "unsafe_witness_passed": null}
+{"exp": "exp2_window_ablation", "scenario_id": "S04_safe_hysteresis_step", "window_size": 4, "status": "SAFE", "safe_cert_passed": true, "unsafe_witness_passed": null}
+{"exp": "exp2_window_ablation", "scenario_id": "S05_slip_pos_push", "window_size": 4, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S06_slip_neg_pull", "window_size": 4, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S07_slip_asymmetric_taxel", "window_size": 4, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S08_total_force_ceiling", "window_size": 4, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S09_sat_both_deep", "window_size": 4, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S10_sat_single_deep", "window_size": 4, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S11_sat_normal_and_tangential", "window_size": 4, "status": "ABSTAIN", "safe_cert_passed": null, "unsafe_witness_passed": true}
+{"exp": "exp2_window_ablation", "scenario_id": "S12_sat_transition_prev_unsat", "window_size": 4, "status": "CORRECTED", "safe_cert_passed": true, "unsafe_witness_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 0, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 1, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 2, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 3, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 4, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 5, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 6, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 7, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 8, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 9, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 10, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 11, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 12, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 13, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 14, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 15, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 16, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 17, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 18, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W2", "step": 19, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 0, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 1, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 2, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 3, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 4, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 5, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 6, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 7, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 8, "status": "SAFE", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 9, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 10, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 11, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 12, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 13, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 14, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 15, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 16, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 17, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 18, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp3_closed_loop", "controller": "ct_shield_W3", "step": 19, "status": "CORRECTED", "abstain_reason": "", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H01_bal_low", "status": "SAFE", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H02_bal_mid", "status": "SAFE", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H03_bal_mid_high", "status": "SAFE", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H04_bal_near4", "status": "SAFE", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H05_right_1", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H06_right_2", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H07_right_3", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H08_right_4", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H09_right_5", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H10_right_6", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H11_left_1", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H12_left_2", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H13_left_3", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H14_left_4", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H15_left_5", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "homo_4.0_4.0", "scenario_id": "H16_left_6", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H01_bal_low", "status": "SAFE", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H02_bal_mid", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H03_bal_mid_high", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H04_bal_near4", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H05_right_1", "status": "CORRECTED", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H06_right_2", "status": "CORRECTED", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H07_right_3", "status": "CORRECTED", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H08_right_4", "status": "CORRECTED", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H09_right_5", "status": "CORRECTED", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H10_right_6", "status": "CORRECTED", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H11_left_1", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H12_left_2", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H13_left_3", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H14_left_4", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H15_left_5", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_2.5_5.5", "scenario_id": "H16_left_6", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H01_bal_low", "status": "SAFE", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H02_bal_mid", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H03_bal_mid_high", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H04_bal_near4", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H05_right_1", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H06_right_2", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H07_right_3", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H08_right_4", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H09_right_5", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H10_right_6", "status": "ABSTAIN", "safe_cert_passed": null}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H11_left_1", "status": "SAFE", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H12_left_2", "status": "CORRECTED", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H13_left_3", "status": "SAFE", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H14_left_4", "status": "CORRECTED", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H15_left_5", "status": "CORRECTED", "safe_cert_passed": true}
+{"exp": "exp4_heterogeneous_sat", "sat_config": "hetero_5.5_2.5", "scenario_id": "H16_left_6", "status": "SAFE", "safe_cert_passed": true}

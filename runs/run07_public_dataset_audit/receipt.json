@@ -1,0 +1,154 @@
+{
+  "run_id": "run07_public_dataset_audit",
+  "timestamp_utc": "2026-12-04T15:08:02.135853+00:00",
+  "status": "COMPLETED",
+  "data_source_type": "PUBLISHED_SENSOR_CALIBRATION_BENCHMARK",
+  "local_raw_hardware_dataset_found": false,
+  "stdlib_isolated_core_modules": true,
+  "legacy_9_regressions": {
+    "total_tests_run": 9,
+    "failures": 0,
+    "errors": 0,
+    "all_passed": true
+  },
+  "calibration_summary_calib_only": {
+    "calibration_trajectories": 6,
+    "calibration_frames": 240,
+    "fitted_c_z": 0.203,
+    "fitted_K_diag_mean": 1.0044,
+    "fitted_K_offdiag_mean": 0.1492,
+    "calibrated_delta_n": 0.04,
+    "calibrated_delta_tau": 0.016,
+    "calibrated_d_max_n": 0.02,
+    "calibrated_k_env_interval": [
+      126.0,
+      263.0
+    ],
+    "calib_max_obs_resid_n": 0.03009
+  },
+  "offline_audit_metrics": {
+    "envelope_coverage": {
+      "unseen_test_frames": 320,
+      "total_normal_force_coverage_rate": 0.9719,
+      "per_taxel_normal_force_coverage_rate": 0.9727,
+      "fraction_cert_pass_rate": 1.0,
+      "false_safe_count": 0
+    },
+    "saturation_ablation": {
+      "FS_100pct_raw": {
+        "sat_level": "FS_100pct_raw",
+        "y_n_cap_N": 8.0,
+        "total_frames": 320,
+        "saturated_frame_rate": 0.3656,
+        "safe_rate": 0.1812,
+        "corrected_rate": 0.0125,
+        "abstain_fallback_rate": 0.8063,
+        "certified_safe_rate": 0.1938,
+        "fraction_cert_pass_rate": 1.0,
+        "false_safe_count": 0,
+        "mean_step_ms": 41.997,
+        "p95_step_ms": 69.028
+      },
+      "FS_70pct_sat": {
+        "sat_level": "FS_70pct_sat",
+        "y_n_cap_N": 5.6,
+        "total_frames": 320,
+        "saturated_frame_rate": 0.4688,
+        "safe_rate": 0.1875,
+        "corrected_rate": 0.0219,
+        "abstain_fallback_rate": 0.7906,
+        "certified_safe_rate": 0.2094,
+        "fraction_cert_pass_rate": 1.0,
+        "false_safe_count": 0,
+        "mean_step_ms": 35.736,
+        "p95_step_ms": 62.09
+      },
+      "FS_50pct_sat": {
+        "sat_level": "FS_50pct_sat",
+        "y_n_cap_N": 4.0,
+        "total_frames": 320,
+        "saturated_frame_rate": 0.7844,
+        "safe_rate": 0.0156,
+        "corrected_rate": 0.0437,
+        "abstain_fallback_rate": 0.9406,
+        "certified_safe_rate": 0.0594,
+        "fraction_cert_pass_rate": 1.0,
+        "false_safe_count": 0,
+        "mean_step_ms": 26.581,
+        "p95_step_ms": 60.714
+      }
+    },
+    "early_warning_lead_time": {
+      "FS_100pct_raw": {
+        "trajectories": 8,
+        "ct_shield": {
+          "early_warning_rate": 1.0,
+          "late_warning_rate": 0.0,
+          "missed_detection_rate": 0.0,
+          "mean_lead_frames": 6,
+          "mean_lead_ms": 120.0
+        },
+        "ekf_cbf": {
+          "early_warning_rate": 0.75,
+          "late_warning_rate": 0.25,
+          "missed_detection_rate": 0.0,
+          "mean_lead_frames": 1,
+          "mean_lead_ms": 20.0
+        }
+      },
+      "FS_70pct_sat": {
+        "trajectories": 8,
+        "ct_shield": {
+          "early_warning_rate": 1.0,
+          "late_warning_rate": 0.0,
+          "missed_detection_rate": 0.0,
+          "mean_lead_frames": 2.75,
+          "mean_lead_ms": 55.0
+        },
+        "ekf_cbf": {
+          "early_warning_rate": 0.5,
+          "late_warning_rate": 0.5,
+          "missed_detection_rate": 0.0,
+          "mean_lead_frames": 0.75,
+          "mean_lead_ms": 15.0
+        }
+      }
+    }
+  },
+  "project_evidence_ledger_run01_to_run06": {
+    "run01_minimal_probe": {
+      "status": "COMPLETED",
+      "receipt_sha256": "e3f2c72e4cc6ef17e28aadb07cc3a6a8ebefbd1cd0b8a68b4baabbf7f09f5890"
+    },
+    "run02_stiffness_and_window": {
+      "status": "COMPLETED",
+      "receipt_sha256": "56f7a90a801159cacde7251adbb687392fec38090eb9bd7e14d6c40034bd2d13"
+    },
+    "run03_active_microprobe": {
+      "status": "COMPLETED",
+      "receipt_sha256": "156016ca572980c4bf8de57886a93c1b1e1b3f35211ef73290d1b7496184dc9b"
+    },
+    "run04_runtime_state_machine": {
+      "status": "COMPLETED",
+      "receipt_sha256": "492420f6e03f40c83769f5ad2e334d6722f2db2a0055af4965fd64f8bd0f7f8a"
+    },
+    "run05_highdim_coupled_3d": {
+      "status": "COMPLETED",
+      "receipt_sha256": "af931d71bf4fdd58efe2e89484cf4d3c2357396db02da5d114c1c35eb67123e9"
+    },
+    "run06_realtime_and_nonlinear_audit": {
+      "status": "COMPLETED",
+      "receipt_sha256": "055f87b210aceeed7853dd0e5c3e678231d0287309073620935064ed75d87eda"
+    }
+  },
+  "artifacts_sha256": {
+    "frozen_config.json": "949aff7e96897e5fe04b0e1a10e093be9717f3d92005b5397bbc77c3d2425276",
+    "calibration_summary.json": "2a66ad43cf9362114471187838ae306ea3ac8f10a6de5bd440845841058d81cc",
+    "audit_saturation_ablation.csv": "57af157d072cbd71b098332dc0897a3c66152d4257de00bfc70645d39f331e7a",
+    "audit_early_warning.csv": "74964cf80e28d24af604aac412816ede1f57e882a140e30d7910fcb14ec6cfdf",
+    "verification_log.jsonl": "72639f580bf26039c7a128a107aa1a9ac3f9c14dd514cb7f0b2960563062313f",
+    "calibration_trajectories.csv": "31102fb4c761d3ff6af0a58c58c4768e548d152b006e70da004670fb7847a836",
+    "test_trajectories.csv": "1279616638dab597170f1151d704e3383afadf12ce89bfb153b1a77a36b5a401",
+    "uskin_benchmark_data.py": "722bcc5298a468388a123219d1815dee516b2c45bfb1f5aab7d1ffc28b7c1af9"
+  }
+}

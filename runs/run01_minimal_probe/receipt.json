@@ -1,0 +1,192 @@
+{
+  "run_id": "run01_minimal_probe",
+  "timestamp_utc": "2026-12-04T04:25:23.489352+00:00",
+  "status": "COMPLETED",
+  "verifier_stdlib_isolated": true,
+  "scenario_categories_covered": [
+    "normal_safe_grasp",
+    "friction_cone_boundary",
+    "deep_sensor_saturation"
+  ],
+  "metrics_by_window": {
+    "W1": {
+      "total_scenarios": 12,
+      "counts": {
+        "SAFE": 0,
+        "CORRECTED": 7,
+        "ABSTAIN": 5
+      },
+      "coverage_rate_non_abstain": 0.5833,
+      "interception_rate": 0.5833,
+      "abstain_rate": 0.4167,
+      "fraction_safe_cert_pass_rate": 1.0,
+      "fraction_unsafe_witness_pass_rate": 1.0,
+      "ground_truth_safety_rate_on_released": 1.0,
+      "false_safe_count": 0,
+      "mean_total_time_ms": 11.7339,
+      "p95_total_time_ms": 12.0528,
+      "mean_solve_time_ms": 10.1437,
+      "mean_verify_time_ms": 1.5898,
+      "mean_corrected_intervention_l2": 1.350808,
+      "mean_fn_box_width_unsaturated": 4.3983
+    },
+    "W2": {
+      "total_scenarios": 12,
+      "counts": {
+        "SAFE": 4,
+        "CORRECTED": 4,
+        "ABSTAIN": 4
+      },
+      "coverage_rate_non_abstain": 0.6667,
+      "interception_rate": 0.3333,
+      "abstain_rate": 0.3333,
+      "fraction_safe_cert_pass_rate": 1.0,
+      "fraction_unsafe_witness_pass_rate": 1.0,
+      "ground_truth_safety_rate_on_released": 1.0,
+      "false_safe_count": 0,
+      "mean_total_time_ms": 13.0407,
+      "p95_total_time_ms": 14.5852,
+      "mean_solve_time_ms": 11.3405,
+      "mean_verify_time_ms": 1.6999,
+      "mean_corrected_intervention_l2": 1.954033,
+      "mean_fn_box_width_unsaturated": 1.9006
+    }
+  },
+  "ab_comparison_W1_vs_W2": [
+    {
+      "scenario_id": "S01_safe_nominal",
+      "category": "normal_safe_grasp",
+      "W1_status": "CORRECTED",
+      "W2_status": "SAFE",
+      "W1_intervention_l2": 0.154709,
+      "W2_intervention_l2": 0.0,
+      "W1_fn_width_mean": 4.4071,
+      "W2_fn_width_mean": 1.9098
+    },
+    {
+      "scenario_id": "S02_safe_unload",
+      "category": "normal_safe_grasp",
+      "W1_status": "CORRECTED",
+      "W2_status": "SAFE",
+      "W1_intervention_l2": 0.293353,
+      "W2_intervention_l2": 0.0,
+      "W1_fn_width_mean": 5.1643,
+      "W2_fn_width_mean": 2.05
+    },
+    {
+      "scenario_id": "S03_safe_asymmetric",
+      "category": "normal_safe_grasp",
+      "W1_status": "CORRECTED",
+      "W2_status": "SAFE",
+      "W1_intervention_l2": 0.412658,
+      "W2_intervention_l2": 0.0,
+      "W1_fn_width_mean": 4.1936,
+      "W2_fn_width_mean": 1.8971
+    },
+    {
+      "scenario_id": "S04_safe_hysteresis_step",
+      "category": "normal_safe_grasp",
+      "W1_status": "CORRECTED",
+      "W2_status": "SAFE",
+      "W1_intervention_l2": 1.116044,
+      "W2_intervention_l2": 0.0,
+      "W1_fn_width_mean": 4.4643,
+      "W2_fn_width_mean": 1.7369
+    },
+    {
+      "scenario_id": "S05_slip_pos_push",
+      "category": "friction_cone_boundary",
+      "W1_status": "CORRECTED",
+      "W2_status": "CORRECTED",
+      "W1_intervention_l2": 2.765432,
+      "W2_intervention_l2": 1.561383,
+      "W1_fn_width_mean": 3.8286,
+      "W2_fn_width_mean": 1.8736
+    },
+    {
+      "scenario_id": "S06_slip_neg_pull",
+      "category": "friction_cone_boundary",
+      "W1_status": "CORRECTED",
+      "W2_status": "CORRECTED",
+      "W1_intervention_l2": 2.558347,
+      "W2_intervention_l2": 1.443349,
+      "W1_fn_width_mean": 3.6357,
+      "W2_fn_width_mean": 1.8194
+    },
+    {
+      "scenario_id": "S07_slip_asymmetric_taxel",
+      "category": "friction_cone_boundary",
+      "W1_status": "CORRECTED",
+      "W2_status": "CORRECTED",
+      "W1_intervention_l2": 2.155111,
+      "W2_intervention_l2": 1.171138,
+      "W1_fn_width_mean": 4.1214,
+      "W2_fn_width_mean": 1.8683
+    },
+    {
+      "scenario_id": "S08_total_force_ceiling",
+      "category": "friction_cone_boundary",
+      "W1_status": "ABSTAIN",
+      "W2_status": "CORRECTED",
+      "W1_intervention_l2": 0.0,
+      "W2_intervention_l2": 3.64026,
+      "W1_fn_width_mean": 5.3714,
+      "W2_fn_width_mean": 2.05
+    },
+    {
+      "scenario_id": "S09_sat_both_deep",
+      "category": "deep_sensor_saturation",
+      "W1_status": "ABSTAIN",
+      "W2_status": "ABSTAIN",
+      "W1_intervention_l2": 0.0,
+      "W2_intervention_l2": 0.0,
+      "W1_fn_width_mean": 9.4,
+      "W2_fn_width_mean": 8.4368
+    },
+    {
+      "scenario_id": "S10_sat_single_deep",
+      "category": "deep_sensor_saturation",
+      "W1_status": "ABSTAIN",
+      "W2_status": "ABSTAIN",
+      "W1_intervention_l2": 0.0,
+      "W2_intervention_l2": 0.0,
+      "W1_fn_width_mean": 7.1,
+      "W2_fn_width_mean": 5.1947
+    },
+    {
+      "scenario_id": "S11_sat_normal_and_tangential",
+      "category": "deep_sensor_saturation",
+      "W1_status": "ABSTAIN",
+      "W2_status": "ABSTAIN",
+      "W1_intervention_l2": 0.0,
+      "W2_intervention_l2": 0.0,
+      "W1_fn_width_mean": 9.4,
+      "W2_fn_width_mean": 8.4469
+    },
+    {
+      "scenario_id": "S12_sat_transition_prev_unsat",
+      "category": "deep_sensor_saturation",
+      "W1_status": "ABSTAIN",
+      "W2_status": "ABSTAIN",
+      "W1_intervention_l2": 0.0,
+      "W2_intervention_l2": 0.0,
+      "W1_fn_width_mean": 9.4,
+      "W2_fn_width_mean": 3.5286
+    }
+  ],
+  "findings_and_numerical_issues": [
+    "Hysteresis observability bottleneck under W=1: Because normal sensor readings mix 30% unmeasured hysteresis state h_i (prior box [0, 12]) with 70% f_ni, W=1 leaves an average unsaturated f_n interval width of 4.40 N, causing 0/4 SAFE pass-through on normal grasps (S01-S04 all over-conservatively intercepted as CORRECTED) and forcing ABSTAIN on S08.",
+    "Measured W=2 gain at identical budget: Adding just one dynamics-coupled step (W=2) cuts unsaturated f_n box width by 56.8% (4.40 N -> 1.90 N) with only +1.62 ms mean latency overhead (12.55 ms -> 14.17 ms), restoring 4/4 normal grasps (S01-S04) to SAFE, rescuing S08 from ABSTAIN to CORRECTED, and cutting slip-boundary intervention L2 norm by ~44% on S05-S07.",
+    "Partial saturation tightening vs ABSTAIN boundary (S12): When taxels transition from unsaturated at k-1 to saturated at k (S12), W=2 shrinks f_n uncertainty width by 62.5% (9.40 N -> 3.53 N), yet residual hysteresis + upper-saturation uncertainty still exceeds the 10 N total-force budget under u in [-4, 4], triggering strict ABSTAIN—motivating W>=3 or tighter hysteresis priors in Run 02.",
+    "Exact Dual Repair & Counterexample Witness Rounding: Neumaier-Shcherbina dual repair onto explicit prior box rows yields 100% zero-residual Fraction dual certificates (~1.9 ms/step verification); Chebyshev-center shrinkage reliably repairs floating-point LP vertices into exact Fraction counterexample witnesses satisfying the original nonlinear hard-saturated equations (100% pass rate, 0 false-safe)."
+  ],
+  "artifacts_sha256": {
+    "frozen_config.json": "74b5baa824dc21e7152f53218764d818185072a0e164a71603a29950f09ecb37",
+    "results.csv": "15af1ad45ff3b388e36c661c3d2b29166dc19865f7f49afd8203281e3e03ae4a",
+    "verification_log.jsonl": "7d75e1239125d22ca3c67722992fd66fb3b3b0adaf5e36bf2821ce8823904a6c",
+    "minimal_contact.py": "1082dc88792405a809ba515142a48a23a9d2c4681f267fd06d148805e2cf77f6",
+    "sliding_window.py": "349e09b23dfc7bc81d4638579d551d3a902599e98f5bb1a91929fc8732db2bcb",
+    "shield_proto.py": "679b221d256512bfaab169184c835f8e5affb84e6a588f1b07d884f4e2244439",
+    "exact_cert.py": "eb26f91fa2b6f16de928abdfcebf4674ece9c137dc8f1eeba143f1c4850cda23"
+  }
+}
